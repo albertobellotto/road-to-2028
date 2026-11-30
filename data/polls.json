@@ -1,0 +1,511 @@
+[
+ {
+  "id": "2026-11-16-emerson-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "Emerson College",
+  "fieldStart": "2026-11-14",
+  "fieldEnd": "2026-11-16",
+  "universe": "Elettori, domanda chiusa",
+  "sample": "1.000 elettori (totale)",
+  "moe": "±3 (totale)",
+  "addedIn": "2026-11-28",
+  "results": [
+   {
+    "slug": "jon-ossoff",
+    "name": "Jon Ossoff",
+    "pct": 17
+   },
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 16
+   },
+   {
+    "slug": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "pct": 15
+   },
+   {
+    "slug": "pete-buttigieg",
+    "name": "Pete Buttigieg",
+    "pct": 14
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "pct": 11
+   },
+   {
+    "slug": "andy-beshear",
+    "name": "Andy Beshear",
+    "pct": 7
+   },
+   {
+    "slug": "mark-kelly",
+    "name": "Mark Kelly",
+    "pct": 4
+   },
+   {
+    "slug": "josh-shapiro",
+    "name": "Josh Shapiro",
+    "pct": 3
+   },
+   {
+    "slug": "jb-pritzker",
+    "name": "JB Pritzker",
+    "pct": 3
+   }
+  ],
+  "note": "Nella domanda aperta Ossoff 17%, AOC 12%, Newsom 8%.",
+  "fonti": [
+   {
+    "label": "Emerson College Polling, 19 novembre",
+    "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-emerson-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Emerson College",
+  "fieldStart": "2026-11-14",
+  "fieldEnd": "2026-11-16",
+  "universe": "Elettori, domanda chiusa",
+  "sample": "1.000 elettori (totale)",
+  "moe": "±3 (totale)",
+  "addedIn": "2026-11-28",
+  "results": [
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 44
+   },
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 24
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 9
+   },
+   {
+    "slug": "donald-trump-jr",
+    "name": "Donald Trump Jr.",
+    "pct": 6
+   }
+  ],
+  "note": "",
+  "fonti": [
+   {
+    "label": "Emerson College Polling, 19 novembre",
+    "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/"
+   },
+   {
+    "label": "Newsweek",
+    "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-echelon-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Echelon Insights",
+  "fieldStart": "2026-11-12",
+  "fieldEnd": "2026-11-16",
+  "universe": "Probabili elettori delle primarie R",
+  "sample": "397",
+  "moe": "",
+  "addedIn": "2026-11-28",
+  "results": [
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 40
+   },
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 26
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 12
+   }
+  ],
+  "note": "Cifre riportate da Newsweek.",
+  "fonti": [
+   {
+    "label": "Newsweek",
+    "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-11-yougov-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Economist/YouGov",
+  "fieldStart": "2026-11-09",
+  "fieldEnd": "2026-11-11",
+  "universe": "Intenzionati a votare alle primarie R",
+  "sample": "1.685 adulti (totale)",
+  "moe": "",
+  "addedIn": "2026-11-28",
+  "results": [
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 40
+   },
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 33
+   }
+  ],
+  "note": "Tra chi si definisce MAGA: Vance 45%, Rubio 35%.",
+  "fonti": [
+   {
+    "label": "Newsweek",
+    "url": "https://newsweek.com/jd-vance-is-magas-choice-for-2028-12721251"
+   }
+  ]
+ },
+ {
+  "id": "2026-09-21-echelon-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "Echelon Insights",
+  "fieldStart": "2026-09-17",
+  "fieldEnd": "2026-09-21",
+  "universe": "Probabili elettori delle primarie D",
+  "sample": "491",
+  "moe": "",
+  "addedIn": "",
+  "results": [
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 24
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "pct": 14
+   }
+  ],
+  "note": "Riportati solo i primi due nomi.",
+  "fonti": [
+   {
+    "label": "Newsweek",
+    "url": "https://www.newsweek.com/kamala-harris-leads-newsom-2028-democrat-front-runners-poll-12559762"
+   },
+   {
+    "label": "PollCheck",
+    "url": "https://www.pollcheck.co.uk/us/primaries/democratic/"
+   }
+  ]
+ },
+ {
+  "id": "2026-09-30-harvardharris-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "Harvard CAPS/Harris",
+  "fieldStart": "",
+  "fieldEnd": "2026-09-30",
+  "dateApprox": true,
+  "dateLabel": "fine settembre 2026",
+  "universe": "Elettori D",
+  "sample": "",
+  "moe": "",
+  "addedIn": "",
+  "results": [
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 38
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "pct": 17
+   }
+  ],
+  "note": "Riportati solo i primi due nomi; data indicativa.",
+  "fonti": [
+   {
+    "label": "Newsweek",
+    "url": "https://www.newsweek.com/kamala-harris-leads-newsom-2028-democrat-front-runners-poll-12559762"
+   }
+  ]
+ },
+ {
+  "id": "2026-06-23-mclaughlin-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "McLaughlin & Associates",
+  "fieldStart": "2026-06-17",
+  "fieldEnd": "2026-06-23",
+  "universe": "Probabili elettori delle primarie D",
+  "sample": "464",
+  "moe": "",
+  "addedIn": "",
+  "results": [
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 26
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "pct": 16
+   },
+   {
+    "slug": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "pct": 9
+   },
+   {
+    "slug": "pete-buttigieg",
+    "name": "Pete Buttigieg",
+    "pct": 8
+   },
+   {
+    "slug": "mark-kelly",
+    "name": "Mark Kelly",
+    "pct": 3
+   }
+  ],
+  "note": "",
+  "fonti": [
+   {
+    "label": "Newsweek",
+    "url": "https://www.newsweek.com/new-poll-shows-how-top-2028-potential-democratic-candidates-have-shifted-12126335"
+   },
+   {
+    "label": "PollCheck",
+    "url": "https://www.pollcheck.co.uk/us/primaries/democratic/"
+   }
+  ]
+ },
+ {
+  "id": "2026-06-25-emerson-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Emerson College",
+  "fieldStart": "2026-06-24",
+  "fieldEnd": "2026-06-25",
+  "universe": "Elettori delle primarie R",
+  "sample": "416",
+  "moe": "±4,8",
+  "addedIn": "",
+  "results": [
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 46
+   },
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 12
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 9
+   }
+  ],
+  "note": "",
+  "fonti": [
+   {
+    "label": "The Independent via AOL",
+    "url": "https://www.aol.com/voters-want-2028-republican-candidate-140605537.html"
+   }
+  ]
+ },
+ {
+  "id": "2026-07-unh-r",
+  "race": "R",
+  "scope": "New Hampshire",
+  "pollster": "UNH Granite State Poll",
+  "fieldStart": "",
+  "fieldEnd": "2026-07-20",
+  "dateApprox": true,
+  "dateLabel": "luglio 2026",
+  "universe": "Probabili elettori delle primarie R del New Hampshire",
+  "sample": "579",
+  "moe": "",
+  "addedIn": "",
+  "results": [
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 36
+   },
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 26
+   }
+  ],
+  "note": "Sondaggio statale: non entra nel grafico nazionale. A febbraio lo stesso istituto dava Vance 53%, Rubio 7%.",
+  "fonti": [
+   {
+    "label": "Fox News, 23 luglio",
+    "url": "https://foxnews.com/politics/poll-complicates-vance-status-trump-likely-2028-heir-apparent"
+   },
+   {
+    "label": "Newsweek",
+    "url": "https://newsweek.com/marco-rubio-surging-as-jd-vance-drops-double-digits-in-new-2028-poll-12230902"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-16-emerson-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "Emerson College",
+  "fieldStart": "2026-11-14",
+  "fieldEnd": "2026-11-16",
+  "universe": "Elettori",
+  "sample": "1.000",
+  "moe": "±3",
+  "addedIn": "2026-11-28",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 37
+   },
+   {
+    "slug": "disapprova",
+    "name": "Disapprova",
+    "pct": 54
+   }
+  ],
+  "note": "",
+  "fonti": [
+   {
+    "label": "Emerson College Polling, 19 novembre",
+    "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-sin-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "Strength In Numbers/Verasight",
+  "fieldStart": "",
+  "fieldEnd": "2026-11-20",
+  "dateApprox": true,
+  "dateLabel": "novembre 2026",
+  "universe": "Adulti",
+  "sample": "",
+  "moe": "",
+  "addedIn": "2026-11-28",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 31
+   }
+  ],
+  "note": "Disapprovazione non riportata nella newsletter; data indicativa.",
+  "fonti": [
+   {
+    "label": "G. Elliott Morris, 22 novembre",
+    "url": "https://www.gelliottmorris.com/p/2026-11-22-sunday-roundup"
+   }
+  ]
+ },
+ {
+  "id": "2026-08-17-emerson-h2h-aoc",
+  "race": "h2h",
+  "scope": "Nazionale",
+  "pollster": "Emerson College/The Hill",
+  "fieldStart": "2026-08-16",
+  "fieldEnd": "2026-08-17",
+  "universe": "Probabili elettori",
+  "sample": "1.000",
+  "moe": "±3",
+  "addedIn": "",
+  "pairs": [
+   {
+    "a": {
+     "slug": "jd-vance",
+     "name": "JD Vance",
+     "pct": 46
+    },
+    "b": {
+     "slug": "alexandria-ocasio-cortez",
+     "name": "Alexandria Ocasio-Cortez",
+     "pct": 44
+    }
+   },
+   {
+    "a": {
+     "slug": "marco-rubio",
+     "name": "Marco Rubio",
+     "pct": 48
+    },
+    "b": {
+     "slug": "alexandria-ocasio-cortez",
+     "name": "Alexandria Ocasio-Cortez",
+     "pct": 43
+    }
+   }
+  ],
+  "results": [],
+  "note": "",
+  "fonti": [
+   {
+    "label": "Newsweek",
+    "url": "https://www.newsweek.com/jon-ossoff-vs-pete-buttigiegs-chances-of-defeating-jd-vance-in-2028-12349300"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-23-yougov-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "Economist/YouGov",
+  "fieldStart": "2026-11-20",
+  "fieldEnd": "2026-11-23",
+  "universe": "Cittadini adulti",
+  "sample": "1.623",
+  "moe": "±2,9",
+  "addedIn": "2026-11-29",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 33
+   },
+   {
+    "slug": "disapprova",
+    "name": "Disapprova",
+    "pct": 63
+   }
+  ],
+  "note": "Nessuna domanda sulle primarie 2028 in questa rilevazione. Nella stessa rilevazione: leader D al Senato Van Hollen 28%, Schumer 14%, non sa 59%; favorevoli/sfavorevoli Kelly 32/23, Cruz 32/48, Ossoff 28/18.",
+  "fonti": [
+   {
+    "label": "YouGov – Toplines Economist/YouGov 20-23 novembre (PDF)",
+    "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econtoplines_wC6LBb7.pdf"
+   },
+   {
+    "label": "Newsweek, 24 novembre",
+    "url": "https://newsweek.com/donald-trump-approval-rating-changed-after-midterms-12765451"
+   }
+  ]
+ }
+]
