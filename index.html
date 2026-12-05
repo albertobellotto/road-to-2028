@@ -92,6 +92,17 @@ mark{background:light-dark(#fff1a8,#5a4d00);color:inherit}
 .kpis{display:flex;flex-wrap:wrap;gap:12px 28px;margin:14px 0}.kpi b{display:block;font-size:clamp(26px,4vw,38px);line-height:1.05;font-weight:800;font-variant-numeric:tabular-nums}.kpi small{color:var(--mute);font-size:13px}
 tr.sel td{background:var(--soft)}tr[data-p]{cursor:pointer}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;max-width:760px;margin:10px 0 6px}
+.tile{aspect-ratio:1;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;font-weight:800;line-height:1.1;border:1px solid var(--rule);background:var(--soft);color:var(--mute);cursor:pointer;padding:0;font-family:inherit}
+.tile small{font-size:11px;font-weight:600}
+.tile.on{color:#fff;border-color:transparent}
+.tile.sel{outline:3px solid var(--ink);outline-offset:1px}
+.tile:disabled{cursor:default}
+.kpis.small b{font-size:clamp(22px,3vw,30px)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;background:var(--soft);white-space:nowrap}
+.pill.ann{background:light-dark(#fff1c2,#4a3d00)}
+select.f{font:16px "Libre Franklin",sans-serif;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+@media(max-width:600px){.tile{font-size:10px}.tile small{display:none}}
 pre,.scroll{overflow-x:auto}html{scroll-padding-top:170px}
 @media(max-width:600px){.brand img{width:64px;height:64px}.brand .bt{font-size:20px}.brand .bt strong{font-size:34px}.board,.grid2{grid-template-columns:minmax(0,1fr)}.col.D{border-right:0;border-bottom:2px solid var(--ink)}header{position:static}table{font-size:13px}}
 </style>
@@ -100,7 +111,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:170px}
 <header><div class="top">
   <a class="brand" href="#ultima"><img src="logo.png" alt="" width="96" height="96"><span class="bt">Road to<br><strong>2028</strong></span></a>
   <nav id="nav">
-    <a href="#ultima">Ultima edizione</a><a href="#candidati">Candidati</a><a href="#termometro">Termometro</a><a href="#sondaggi">Sondaggi</a><a href="#temi">Temi</a><a href="#archivio">Archivio</a>
+    <a href="#ultima">Ultima edizione</a><a href="#candidati">Candidati</a><a href="#termometro">Termometro</a><a href="#sondaggi">Sondaggi</a><a href="#viaggi">Viaggi</a><a href="#temi">Temi</a><a href="#archivio">Archivio</a>
   </nav>
   <input id="q" type="search" placeholder="Cerca nome, tema, testata…" aria-label="Cerca">
 </div></header>
@@ -108,7 +119,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:170px}
 <script>
 {
 const app=document.getElementById('app'),q=document.getElementById('q');
-let EDS=[],POLLS=[],state='loading',tema='regole',race='D',selPoll=null,ro=null;
+let EDS=[],POLLS=[],state='loading',tema='regole',race='D',selPoll=null,ro=null,vParty='',vCand='',vState='';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
 const fdate=d=>{const p=String(d||'').split('-');return p.length===3?(+p[2])+' '+MESI[+p[1]-1]+' '+p[0]:esc(d)};
@@ -146,6 +157,7 @@ function edition(e){
   +'<section class="band" style="padding-inline:0"><h2>La settimana in cinque punti</h2><ol class="pts prose">'+(e.punti||[]).map(p=>'<li>'+(p.title?'<strong>'+HL(p.title)+'.</strong> ':'')+HL(p.text)+fonti(p.fonti)+'</li>').join('')+'</ol></section>'
   +'<section class="band" style="padding-inline:0"><h2>Chi sale, chi scende</h2>'+board(e)+'</section>'
   +'<section class="band" style="padding-inline:0"><div class="grid2"><div><h2 style="color:var(--d)">Democratici</h2><div class="prose">'+byP('D')+'</div></div><div><h2 style="color:var(--r)">Repubblicani</h2><div class="prose">'+byP('R')+'</div></div></div></section>'
+  +'<section class="band" style="padding-inline:0"><h2>Viaggi e tappe della settimana</h2>'+tripRows((e.viaggi||[]).slice().sort((a,b)=>String(a.dateStart||'').localeCompare(String(b.dateStart||''))),true)+'<p class="note"><a href="#viaggi">Mappa e storico dei viaggi</a></p></section>'
   +[['regole','Regole e calendario'],['soldi','Soldi'],['sondaggi','Sondaggi']].map(([k,l])=>{const ps=k==='sondaggi'?POLLS.filter(p=>p.addedIn===e.date).sort(byDate):[];return'<section class="band" style="padding-inline:0"><h2>'+l+'</h2>'+(ps.length?'<p class="meta">Sondaggi con cifre registrati questa settimana · <a href="#sondaggi">grafici e storico</a></p>'+ps.map(pollCard).join(''):'')+'<div class="prose">'+items(e[k])+'</div></section>'}).join('')
   +'<section class="band" style="padding-inline:0"><h2>Prossima settimana</h2><table class="prose"><tbody>'+(e.prossima||[]).map(p=>'<tr><td class="when">'+esc(p.when)+'</td><td>'+HL(p.text)+(p.fonti?fonti(p.fonti):'')+'</td></tr>').join('')+'</tbody></table></section>'
   +((e.spunti||[]).length?'<section class="band" style="padding-inline:0"><h2>Spunti editoriali</h2><div class="prose">'+(e.spunti||[]).map(s=>'<div class="entry"><h3>'+HL(s.title)+'</h3><p>'+HL(s.text)+'</p></div>').join('')+'</div></section>':'')
@@ -163,7 +175,8 @@ function scheda(slug){
   const ents=[];for(const e of EDS)for(const x of e.candidati||[])if((x.slugs||[]).includes(slug))ents.push(cand(x,e.date));
   const pl=POLLS.filter(p=>(p.results||[]).some(x=>x.slug===slug)).sort(byDate);
   const ptab=pl.length?'<h2 style="margin-top:28px">Nei sondaggi</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Istituto</th><th>Ambito</th><th>Corsa</th><th style="text-align:right">%</th></tr></thead><tbody>'+pl.map(p=>'<tr><td class="when">'+pdate(p)+'</td><td>'+esc(p.pollster)+'</td><td>'+esc(p.scope)+'</td><td>'+RACES[p.race]+'</td><td class="n"><strong>'+esc(p.results.find(x=>x.slug===slug).pct)+'%</strong></td></tr>').join('')+'</tbody></table></div>':'';
-  return '<p class="meta"><a href="#candidati">← Candidati</a></p><h1><span class="party '+esc(c.party)+'"></span>'+esc(c.name)+'</h1><h2>Termometro nel tempo</h2>'+strip+ptab+'<h2 style="margin-top:28px">Cronologia</h2><div class="prose">'+(ents.join('')||'<p class="meta">Nessuna scheda dedicata.</p>')+'</div>';
+  const vtab=(t=>t.length?'<h2 style="margin-top:28px">Viaggi</h2>'+tripRows(t,false):'')(allTrips().filter(v=>v.slug===slug));
+  return '<p class="meta"><a href="#candidati">← Candidati</a></p><h1><span class="party '+esc(c.party)+'"></span>'+esc(c.name)+'</h1><h2>Termometro nel tempo</h2>'+strip+ptab+vtab+'<h2 style="margin-top:28px">Cronologia</h2><div class="prose">'+(ents.join('')||'<p class="meta">Nessuna scheda dedicata.</p>')+'</div>';
 }
 function termometro(){
   const C=index(),ds=EDS.map(e=>e.date).sort().slice(-16);
@@ -183,6 +196,7 @@ function cerca(k){
   for(const e of EDS){
     for(const p of e.punti||[])if(hit(p.text)||hit(p.title))out.push('<div class="entry"><h3>'+(p.title?HL(p.title):'Punto della settimana')+'<span class="tag">'+fdate(e.date)+'</span></h3><p>'+HL(p.text)+'</p>'+fonti(p.fonti)+'</div>');
     for(const x of e.candidati||[])if(hit(x.title)||hit(x.cosa)||hit(x.perche)||(x.fonti||[]).some(f=>hit(f.label)))out.push(cand(x,e.date));
+    const vh=(e.viaggi||[]).filter(v=>hit(v.name)||hit(v.luogo)||hit(STN[v.usState])||hit(v.paese)||hit(v.nota));if(vh.length)out.push('<h3>Viaggi<span class="tag">'+fdate(e.date)+'</span></h3>'+tripRows(vh,true));
     for(const t of ['regole','soldi','sondaggi'])for(const i of (e[t]&&e[t].items)||[])if(hit(i.title)||hit(i.text)||hit(i.cosa)||(i.fonti||[]).some(f=>hit(f.label)))out.push(items({items:[i]},e.date));
   }
   return '<h1>Risultati per “'+esc(k)+'”</h1><p class="meta">'+out.length+' voci trovate</p><div class="prose">'+(out.join('')||'<p class="empty">Nessun risultato.</p>')+'</div>';
@@ -258,6 +272,40 @@ function drawChart(){
   };
   if(ro)ro.disconnect();ro=new ResizeObserver(draw);ro.observe(fig);
 }
+
+const US=[['AK','Alaska',0,0],['ME','Maine',11,0],['VT','Vermont',10,1],['NH','New Hampshire',11,1],['WA','Washington',1,2],['ID','Idaho',2,2],['MT','Montana',3,2],['ND','North Dakota',4,2],['MN','Minnesota',5,2],['IL','Illinois',6,2],['WI','Wisconsin',7,2],['MI','Michigan',8,2],['NY','New York',9,2],['RI','Rhode Island',10,2],['MA','Massachusetts',11,2],['OR','Oregon',1,3],['NV','Nevada',2,3],['WY','Wyoming',3,3],['SD','South Dakota',4,3],['IA','Iowa',5,3],['IN','Indiana',6,3],['OH','Ohio',7,3],['PA','Pennsylvania',8,3],['NJ','New Jersey',9,3],['CT','Connecticut',10,3],['CA','California',1,4],['UT','Utah',2,4],['CO','Colorado',3,4],['NE','Nebraska',4,4],['MO','Missouri',5,4],['KY','Kentucky',6,4],['WV','West Virginia',7,4],['VA','Virginia',8,4],['MD','Maryland',9,4],['DE','Delaware',10,4],['AZ','Arizona',2,5],['NM','New Mexico',3,5],['KS','Kansas',4,5],['AR','Arkansas',5,5],['TN','Tennessee',6,5],['NC','North Carolina',7,5],['SC','South Carolina',8,5],['DC','Washington DC',9,5],['OK','Oklahoma',4,6],['LA','Louisiana',5,6],['MS','Mississippi',6,6],['AL','Alabama',7,6],['GA','Georgia',8,6],['HI','Hawaii',0,7],['TX','Texas',4,7],['FL','Florida',9,7]];
+const STN=Object.fromEntries(US.map(s=>[s[0],s[1]]));
+function allTrips(){
+  const seen=new Set(),out=[];
+  for(const e of EDS.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))))for(const v of e.viaggi||[]){
+    const k=[v.slug,v.dateStart,v.luogo,v.usState].join('|');if(seen.has(k))continue;seen.add(k);out.push(Object.assign({ed:e.date},v));
+  }
+  return out.sort((a,b)=>String(b.dateStart||'').localeCompare(String(a.dateStart||'')));
+}
+const tdate=v=>v.dateLabel?esc(v.dateLabel):(fdate(v.dateStart).replace(/ \d{4}$/,'')+(v.dateEnd&&v.dateEnd!==v.dateStart?'–'+fdate(v.dateEnd).replace(/ \d{4}$/,''):''));
+const tplace=v=>esc(v.luogo||'')+(v.usState?((v.luogo?', ':'')+esc(STN[v.usState]||v.usState)):(v.paese&&v.paese!=='Stati Uniti'?((v.luogo?', ':'')+esc(v.paese)):''));
+function tripRows(list,showCand){
+  if(!list.length)return'<p class="meta">Nessun viaggio registrato.</p>';
+  return '<div class="scroll"><table class="stack"><thead><tr><th>Date</th>'+(showCand?'<th>Candidato</th>':'')+'<th>Dove</th><th>Tipo</th><th>Note e fonti</th></tr></thead><tbody>'+list.map(v=>'<tr><td class="when">'+tdate(v)+(v.stato==='annunciato'?' <span class="pill ann">annunciato</span>':'')+'</td>'+(showCand?'<td><a href="#c-'+esc(v.slug)+'"><span class="party '+esc(v.party)+'"></span>'+esc(v.name)+'</a></td>':'')+'<td>'+tplace(v)+'</td><td><span class="pill">'+esc(v.tipo||'')+'</span></td><td>'+HL(v.nota||'')+fonti(v.fonti)+'</td></tr>').join('')+'</tbody></table></div>';
+}
+function viaggi(){
+  const all=allTrips();
+  if(!all.length)return'<h1>Viaggi dei candidati</h1><p class="empty">Nessun viaggio registrato ancora.</p>';
+  const cands=[...new Map(all.map(v=>[v.slug,{slug:v.slug,name:v.name,party:v.party}])).values()].sort((a,b)=>a.name.localeCompare(b.name));
+  let list=all.filter(v=>(!vParty||v.party===vParty)&&(!vCand||v.slug===vCand));
+  const cnt={};for(const v of list)if(v.usState&&v.stato!=='annunciato')cnt[v.usState]=(cnt[v.usState]||0)+1;
+  const max=Math.max(1,...Object.values(cnt));
+  const col=vParty==='R'?'var(--r)':vParty==='D'?'var(--d)':'var(--ink)';
+  const tiles='<div class="tiles" role="group" aria-label="Mappa degli Stati visitati">'+US.map(([c,n,x,y])=>{const k=cnt[c]||0;const st=k?'background:color-mix(in srgb,'+col+' '+Math.round(35+65*k/max)+'%,var(--bg))':'';return'<button class="tile'+(k?' on':'')+(vState===c?' sel':'')+'" style="grid-column:'+(x+1)+';grid-row:'+(y+1)+';'+st+'" data-st="'+c+'" title="'+esc(n)+': '+k+(k===1?' viaggio':' viaggi')+'" aria-label="'+esc(n)+', '+k+' viaggi"'+(k?'':' disabled')+'>'+c+(k?'<small>'+k+'</small>':'')+'</button>'}).join('')+'</div>';
+  const shown=vState?list.filter(v=>v.usState===vState):list;
+  const done=list.filter(v=>v.stato!=='annunciato'),states=new Set(done.filter(v=>v.usState).map(v=>v.usState)),abroad=done.filter(v=>v.paese&&v.paese!=='Stati Uniti');
+  const byC={};for(const v of done)byC[v.name]=(byC[v.name]||0)+1;const top=Object.entries(byC).sort((a,b)=>b[1]-a[1])[0];
+  const tabs='<div class="tabs">'+[['','Tutti'],['D','Democratici'],['R','Repubblicani']].map(([k,l])=>'<button data-vp="'+k+'" aria-pressed="'+(vParty===k)+'">'+l+'</button>').join('')+'<select class="f" id="vcand" aria-label="Candidato"><option value="">Tutti i candidati</option>'+cands.filter(c=>!vParty||c.party===vParty).map(c=>'<option value="'+esc(c.slug)+'"'+(c.slug===vCand?' selected':'')+'>'+esc(c.name)+'</option>').join('')+'</select></div>';
+  return '<h1>Viaggi dei candidati</h1><p class="meta">Dove vanno i possibili candidati: Stati chiave, raccolte fondi, comizi per altri, missioni all’estero. Clicca uno Stato per filtrare.</p>'+tabs
+  +'<div class="kpis small"><div class="kpi"><b>'+done.length+'</b><small>viaggi registrati</small></div><div class="kpi"><b>'+states.size+'</b><small>Stati visitati</small></div><div class="kpi"><b>'+abroad.length+'</b><small>tappe all’estero</small></div>'+(top?'<div class="kpi"><b>'+esc(top[0].split(' ').slice(-1)[0])+'</b><small>il più in movimento ('+top[1]+')</small></div>':'')+'</div>'
+  +tiles+'<p class="note">Intensità del colore = numero di viaggi nello Stato (esclusi quelli solo annunciati).'+(vState?' Filtro: <strong>'+esc(STN[vState])+'</strong> · <a href="#viaggi" data-clear="1">togli filtro</a>':'')+'</p>'
+  +'<h2 style="margin-top:24px">Elenco</h2>'+tripRows(shown,true);
+}
 function render(){
   const h=location.hash.slice(1)||'ultima',k=q.value.trim();
   for(const a of document.querySelectorAll('nav a'))a.setAttribute('aria-current',a.getAttribute('href')==='#'+h||(h.startsWith('c-')&&a.getAttribute('href')==='#candidati')||(h.startsWith('e-')&&a.getAttribute('href')==='#archivio')?'page':'false');
@@ -271,6 +319,7 @@ function render(){
   else if(h==='termometro')html=termometro();
   else if(h==='temi')html=temi();
   else if(h==='sondaggi')html=sondaggi();
+  else if(h==='viaggi')html=viaggi();
   else if(h==='archivio')html=archivio();
   else if(h.startsWith('e-'))html=(e=>e?edition(e):'<p class="empty">Edizione non trovata.</p>')(EDS.find(e=>e.date===h.slice(2)));
   else html=edition(EDS[0]);
@@ -280,9 +329,13 @@ function render(){
 }
 app.addEventListener('click',ev=>{
   const b=ev.target.closest('button[data-t]');if(b){tema=b.dataset.t;render();return}
+  const vp=ev.target.closest('button[data-vp]');if(vp){vParty=vp.dataset.vp;vCand='';vState='';render();return}
+  const ts=ev.target.closest('button[data-st]');if(ts){vState=vState===ts.dataset.st?'':ts.dataset.st;render();return}
+  const cl=ev.target.closest('a[data-clear]');if(cl){ev.preventDefault();vState='';render();return}
   const r=ev.target.closest('button[data-r]');if(r){race=r.dataset.r;selPoll=null;render();return}
   const tr=ev.target.closest('tr[data-p]');if(tr){selPoll=tr.dataset.p;render();const d=[...document.querySelectorAll('h2')].pop();if(d)d.scrollIntoView({block:'start'})}
 });
+app.addEventListener('change',ev=>{if(ev.target.id==='vcand'){vCand=ev.target.value;vState='';render()}});
 app.addEventListener('keydown',ev=>{const tr=ev.target.closest('tr[data-p]');if(tr&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();tr.click()}});
 let tq;q.addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(render,180)});
 window.addEventListener('hashchange',()=>{q.value='';render();scrollTo(0,0)});

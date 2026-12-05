@@ -664,5 +664,142 @@
     "trend": "down"
    }
   ]
- }
+ },
+ "viaggi": [
+  {
+   "slug": "cory-booker",
+   "name": "Cory Booker",
+   "party": "D",
+   "dateStart": "2026-11-05",
+   "dateEnd": "",
+   "dateLabel": "inizio novembre",
+   "stato": "fatto",
+   "luogo": "",
+   "usState": "SC",
+   "paese": "Stati Uniti",
+   "tipo": "Stato chiave",
+   "nota": "Torna in South Carolina subito dopo le midterm, primo Stato del calendario democratico 2028.",
+   "fonti": [
+    {
+     "label": "Axios – Booker torna subito in South Carolina (5 novembre)",
+     "url": "https://axios.com/2026/11/05/cory-booker-south-carolina-2028-president"
+    }
+   ]
+  },
+  {
+   "slug": "pete-buttigieg",
+   "name": "Pete Buttigieg",
+   "party": "D",
+   "dateStart": "2026-11-20",
+   "dateEnd": "",
+   "dateLabel": "novembre, dopo le midterm",
+   "stato": "fatto",
+   "luogo": "Denver",
+   "usState": "CO",
+   "paese": "Stati Uniti",
+   "tipo": "Evento di partito",
+   "nota": "Protagonista del raduno post-midterm «What's Next»; presenti anche Slotkin, Moore e Gallego.",
+   "fonti": []
+  },
+  {
+   "slug": "gavin-newsom",
+   "name": "Gavin Newsom",
+   "party": "D",
+   "dateStart": "2026-11-17",
+   "dateEnd": "",
+   "dateLabel": "novembre",
+   "stato": "fatto",
+   "luogo": "Antalya",
+   "usState": "",
+   "paese": "Turchia",
+   "tipo": "Estero",
+   "nota": "COP31: incontri con Lula e Guterres.",
+   "fonti": []
+  },
+  {
+   "slug": "gavin-newsom",
+   "name": "Gavin Newsom",
+   "party": "D",
+   "dateStart": "2026-11-18",
+   "dateEnd": "",
+   "dateLabel": "novembre",
+   "stato": "fatto",
+   "luogo": "Varsavia",
+   "usState": "",
+   "paese": "Polonia",
+   "tipo": "Estero",
+   "nota": "Patto sull'energia pulita.",
+   "fonti": []
+  },
+  {
+   "slug": "gavin-newsom",
+   "name": "Gavin Newsom",
+   "party": "D",
+   "dateStart": "2026-11-19",
+   "dateEnd": "",
+   "dateLabel": "novembre",
+   "stato": "fatto",
+   "luogo": "Leopoli",
+   "usState": "",
+   "paese": "Ucraina",
+   "tipo": "Estero",
+   "nota": "Visita ai soldati feriti.",
+   "fonti": []
+  },
+  {
+   "slug": "gavin-newsom",
+   "name": "Gavin Newsom",
+   "party": "D",
+   "dateStart": "2026-11-21",
+   "dateEnd": "",
+   "dateLabel": "novembre",
+   "stato": "fatto",
+   "luogo": "Washington",
+   "usState": "DC",
+   "paese": "Stati Uniti",
+   "tipo": "Istituzionale",
+   "nota": "Aiuti contro gli incendi, piano sulla sicurezza dell'AI, foto con Hakeem Jeffries.",
+   "fonti": []
+  },
+  {
+   "slug": "jd-vance",
+   "name": "JD Vance",
+   "party": "R",
+   "dateStart": "2026-12-15",
+   "dateEnd": "",
+   "dateLabel": "dicembre",
+   "stato": "annunciato",
+   "luogo": "Phoenix",
+   "usState": "AZ",
+   "paese": "Stati Uniti",
+   "tipo": "Evento di movimento",
+   "nota": "Ospite principale di AmericaFest di Turning Point.",
+   "fonti": [
+    {
+     "label": "Axios – McEntee e la base MAGA (22 novembre)",
+     "url": "https://www.axios.com/2026/11/22/trump-mcentee-maga-tiktok"
+    }
+   ]
+  },
+  {
+   "slug": "johnny-mcentee",
+   "name": "Johnny McEntee",
+   "party": "R",
+   "dateStart": "2026-12-15",
+   "dateEnd": "",
+   "dateLabel": "dicembre",
+   "stato": "annunciato",
+   "luogo": "Phoenix",
+   "usState": "AZ",
+   "paese": "Stati Uniti",
+   "tipo": "Evento di movimento",
+   "nota": "Tra gli oratori di AmericaFest.",
+   "fonti": [
+    {
+     "label": "Axios – McEntee e la base MAGA (22 novembre)",
+     "url": "https://www.axios.com/2026/11/22/trump-mcentee-maga-tiktok"
+    }
+   ]
+  }
+ ]
 }
