@@ -1,0 +1,633 @@
+{
+ "candidati": [
+  {
+   "cosa": "Alle 5:14 del 6 dicembre, quattordici minuti dopo lo scoop del New York Times, ha diffuso un omaggio a Schumer («non ci sarà mai un altro newyorkese come lui»): il tempismo, nota POLITICO, fa pensare che fosse pronta. Il suo staff non commenta; chi le è vicino la descrive «genuinamente indecisa». Il 2 dicembre il PAC indipendente Run AOC ha lanciato uno spot per spingerla alla presidenza («La fiaccola passerà comunque. La domanda è quando»). Shawn Fain (UAW) la indica come la più forte tra i possibili candidati. Nell'analisi di Strength In Numbers è la figura che più collega elettorati diversi (punteggio 100 sull'indice di «ponte»).",
+   "fonti": [
+    {
+     "label": "POLITICO – ‘Sen. AOC’: il ritiro di Schumer (6 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/sen-aoc-schumer-retirement-avoids-153812194.html"
+    },
+    {
+     "label": "CNBC – Schumer e la scelta di AOC (6 dic)",
+     "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+    },
+    {
+     "label": "Spectrum News – Il PAC che spinge AOC alla Casa Bianca (2 dic)",
+     "url": "https://spectrumnews1.com/ky/louisville/politics/2026/12/02/pac-rep--alexandria-ocasio-cortez-presidential-run"
+    },
+    {
+     "label": "JoeMyGod – Run AOC lancia lo spot (2 dic)",
+     "url": "https://www.joemygod.com/2026/12/new-pac-launches-push-for-aoc-to-seek-presidency/"
+    },
+    {
+     "label": "Political Wire / POLITICO – Fain kingmaker in Michigan (30 nov)",
+     "url": "https://politicalwire.com/2026/11/30/the-stars-are-aligned-for-shawn-fain/"
+    },
+    {
+     "label": "G. Elliott Morris – La mappa delle seconde scelte (30 nov)",
+     "url": "https://www.gelliottmorris.com/p/2026-11-30-2028-democratic-republican-primary-clusters"
+    }
+   ],
+   "names": [
+    "Alexandria Ocasio-Cortez"
+   ],
+   "party": "D",
+   "perche": "Il ritiro di Schumer toglie l'ostacolo di una primaria contro il leader e rende il Senato una strada a probabilità molto più alta: «It's Sen. AOC, if she wants it». Se sceglie il Senato, la corsia progressista per la Casa Bianca resta a Ro Khanna e aumenta la pressione su Abdul El-Sayed, che però ripete di non essere interessato.",
+   "slugs": [
+    "alexandria-ocasio-cortez"
+   ],
+   "title": "Alexandria Ocasio-Cortez"
+  },
+  {
+   "cosa": "Ultimo atto da presidente della DGA ad Asheville (4-5 dicembre): chiede al DNC di rivedere il pledge sul finanziamento, difende la scelta di investire solo 1 milione nella corsa texana di Gina Hinojosa («giudicati sui risultati») e definisce «ingiuste» le critiche sui latinos. Katie Hobbs gli succede alla guida della DGA nel 2027. La senatrice repubblicana Katie Britt lo indica come il democratico che potrebbe dare più problemi al Gop.",
+   "fonti": [
+    {
+     "label": "POLITICO via Yahoo – Beshear chiede al DNC di cambiare il pledge (5 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html"
+    },
+    {
+     "label": "Yahoo News – Hobbs nuova presidente della DGA (5 dic)",
+     "url": "https://yahoo.com/news/politics/articles/exclusive-katie-hobbs-outlines-plan-233724498.html"
+    },
+    {
+     "label": "Kentucky Lantern – Heckbent, il PAC di Beshear, e il pledge DNC (dic)",
+     "url": "https://www.newsfromthestates.com/node/439968"
+    }
+   ],
+   "names": [
+    "Andy Beshear"
+   ],
+   "party": "D",
+   "perche": "Beshear apre il primo scontro di regole con il DNC e si costruisce il ruolo di portavoce dei governatori. Ma la deputata texana Sylvia Garcia avverte che «nel 2028 la memoria sarà altrettanto lucida»: la ferita con i latinos resta aperta.",
+   "slugs": [
+    "andy-beshear"
+   ],
+   "title": "Andy Beshear"
+  },
+  {
+   "cosa": "Unico senatore ad astenersi nel voto Schumer-Van Hollen. Nell'analisi di Strength In Numbers sulle seconde scelte (Verasight, 11-13 novembre) è il candidato più centrale insieme a Buttigieg; 29 intervistati li nominano in coppia. Secondo Jonathan Martin (POLITICO) anche lui, come AOC e Harris, è al centro dei calcoli della DGA di Asheville.",
+   "fonti": [
+    {
+     "label": "G. Elliott Morris – La mappa delle seconde scelte (30 nov)",
+     "url": "https://www.gelliottmorris.com/p/2026-11-30-2028-democratic-republican-primary-clusters"
+    },
+    {
+     "label": "Chris Cillizza – Il discorso da candidato di Vance (2 dic)",
+     "url": "https://chriscillizza.substack.com/p/jd-vance-just-gave-a-major-2028-campaign"
+    }
+   ],
+   "names": [
+    "Jon Ossoff"
+   ],
+   "party": "D",
+   "perche": "Ossoff si conferma il nome di consenso nel centro del partito, ma l'astensione è stata letta da Cillizza come un eccesso di calcolo che rischia di intaccare la sua dote principale, l'autenticità.",
+   "slugs": [
+    "jon-ossoff"
+   ],
+   "title": "Jon Ossoff"
+  },
+  {
+   "cosa": "Sconfitto 38-12 nella corsa a leader il 1° dicembre. Domenica a «Meet the Press» ha definito il ritiro di Schumer «la decisione giusta» e ha detto che Ocasio-Cortez sarebbe «una grande senatrice».",
+   "fonti": [
+    {
+     "label": "NBC News – Schumer non si ricandida (6 dic)",
+     "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
+    },
+    {
+     "label": "Yahoo News – Schumer, il voto 38-12 e il ritiro (6 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/sen-chuck-schumer-76-announces-174100866.html"
+    }
+   ],
+   "names": [
+    "Chris Van Hollen"
+   ],
+   "party": "D",
+   "perche": "Esce dalla sfida come riferimento della sinistra anti-establishment al Senato e prenota la successione a leader nel 2029 insieme a Brian Schatz, appena eletto numero due. POLITICO misurerà la prossima settimana se il suo profilo nazionale è cresciuto.",
+   "slugs": [
+    "chris-van-hollen"
+   ],
+   "title": "Chris Van Hollen"
+  },
+  {
+   "cosa": "Strength In Numbers: Harris è nominata spesso (76 prime o seconde scelte) ma il 43% dei suoi sostenitori non indica nessun altro, contro il 18% di Newsom e il 16% di Buttigieg; Buttigieg è il democratico più citato (27% di chi nomina qualcuno). Il POLITICO Poll del 5 dicembre conferma che gli elettori democratici non riconoscono un leader: Harris resta la più citata con il 15-20%. Newsom ha parlato al POLITICO Decoded Summit di San Francisco.",
+   "fonti": [
+    {
+     "label": "G. Elliott Morris – La mappa delle seconde scelte (30 nov)",
+     "url": "https://www.gelliottmorris.com/p/2026-11-30-2028-democratic-republican-primary-clusters"
+    },
+    {
+     "label": "Strength In Numbers/Verasight – topline e metodo",
+     "url": "https://www.gelliottmorris.com/poll"
+    }
+   ],
+   "names": [
+    "Kamala Harris",
+    "Pete Buttigieg",
+    "Gavin Newsom"
+   ],
+   "party": "D",
+   "perche": "Il vantaggio di Harris nei sondaggi a lista chiusa è soprattutto notorietà: nelle seconde scelte non fa da ponte verso nessuna area del partito, a differenza di Buttigieg e Newsom.",
+   "slugs": [
+    "kamala-harris",
+    "pete-buttigieg",
+    "gavin-newsom"
+   ],
+   "title": "Kamala Harris, Pete Buttigieg, Gavin Newsom"
+  },
+  {
+   "cosa": "Sherrill, governatrice del New Jersey, secondo POLITICO non chiude la porta al 2028 («vedo lampi di brillantezza in molti candidati»). Fain boccia Whitmer («un no secco») per la posizione sullo sciopero del 2023 e resta freddo su Kelly per il PRO Act. Khanna ha guidato l'attacco a Vance sul caso Huang. El-Sayed, senatore eletto del Michigan, firma un contratto con Crown per un libro e ribadisce a CNN di non pensare al 2028.",
+   "fonti": [
+    {
+     "label": "Political Wire / POLITICO – Fain kingmaker in Michigan (30 nov)",
+     "url": "https://politicalwire.com/2026/11/30/the-stars-are-aligned-for-shawn-fain/"
+    },
+    {
+     "label": "Axios – Khanna: Vance chiamò il board Nvidia (2 dic)",
+     "url": "https://axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+    }
+   ],
+   "names": [
+    "Mikie Sherrill",
+    "Gretchen Whitmer",
+    "Mark Kelly",
+    "Ro Khanna",
+    "Abdul El-Sayed"
+   ],
+   "party": "D",
+   "perche": "Il Michigan, quinto nel calendario democratico, voterà alla vigilia dei rinnovi contrattuali dell'auto: il veto di Fain pesa su Whitmer e Kelly.",
+   "slugs": [
+    "mikie-sherrill",
+    "gretchen-whitmer",
+    "mark-kelly",
+    "ro-khanna",
+    "abdul-el-sayed"
+   ],
+   "title": "Mikie Sherrill, Gretchen Whitmer, Mark Kelly, Ro Khanna, Abdul El-Sayed"
+  },
+  {
+   "cosa": "Discorso del 1° dicembre alla Samford University di Birmingham: il Gop ha perso perché gli elettori volevano «un cambiamento vero, e in fretta»; la sanità non è «un tema democratico»; cita la «destinazione universale dei beni» della dottrina sociale cristiana. Silenzio sulla guerra con l'Iran. Poi il caso Nvidia: Huang testimonia sulla sua telefonata. Il 2 dicembre ha ospitato il ricevimento di Natale alla residenza del vicepresidente con mezzo governo e Donald Trump Jr.",
+   "fonti": [
+    {
+     "label": "TNND/KOMO – Vance a Samford (1 dic)",
+     "url": "https://komonews.com/news/nation-world/jd-vance-samford-university-alabama-american-democracy-midterm-elections-2028-donald-trump-republican-party"
+    },
+    {
+     "label": "Reuters via Cyprus Mail – Vance traccia il pitch 2028 (2 dic)",
+     "url": "https://cyprus-mail.com/2026/12/02/vance-lays-out-early-2028-pitch-signalling-path-beyond-trump"
+    },
+    {
+     "label": "Baptist News – Vance, fede e populismo (2 dic)",
+     "url": "https://baptistnews.com/article/at-samford-vance-touts-faith-as-fuel-for-magas-populist-agenda/"
+    },
+    {
+     "label": "Breitbart – Vance: sanità per tutti (1 dic)",
+     "url": "https://www.breitbart.com/politics/2026/12/01/jd-vance-calls-for-gop-to-support-health-care-for-all-americans/"
+    },
+    {
+     "label": "IBTimes UK – Huang al Senato: «Vance mi ha chiamato» (3 dic)",
+     "url": "https://www.ibtimes.co.uk/jensen-huang-jd-vance-nvidia-return-assurances-1836554"
+    },
+    {
+     "label": "Political Wire – «Vance gets veeped» (4 dic)",
+     "url": "https://politicalwire.com/2026/12/04/vance-gets-veeped/"
+    }
+   ],
+   "names": [
+    "JD Vance"
+   ],
+   "party": "R",
+   "perche": "Vance prova a costruirsi un profilo autonomo (populismo economico, fede) senza rompere con Trump, ma il dossier Nvidia gli ricorda i legami con la Silicon Valley e confonde la sua linea sulla Cina. E presto gli chiederanno cosa avrebbe fatto di diverso dal presidente.",
+   "slugs": [
+    "jd-vance"
+   ],
+   "title": "JD Vance"
+  },
+  {
+   "cosa": "Nell'analisi delle seconde scelte di Strength In Numbers è il centro indiscusso del campo repubblicano: nominato dal 62% dei repubblicani che indicano qualcuno (40% del totale), punteggio di centralità 100 contro 87 di Vance e 72 di DeSantis. Il senatore John Kennedy vuole sentire «probabilmente» anche Rubio sul caso Huang.",
+   "fonti": [
+    {
+     "label": "G. Elliott Morris – La mappa delle seconde scelte (30 nov)",
+     "url": "https://www.gelliottmorris.com/p/2026-11-30-2028-democratic-republican-primary-clusters"
+    },
+    {
+     "label": "Political Wire – «Vance gets veeped» (4 dic)",
+     "url": "https://politicalwire.com/2026/12/04/vance-gets-veeped/"
+    }
+   ],
+   "names": [
+    "Marco Rubio"
+   ],
+   "party": "R",
+   "perche": "Mentre Vance assorbe i costi del caso Nvidia, Rubio consolida lo status di alternativa naturale; il suo coinvolgimento nelle audizioni resta l'unico rischio visibile.",
+   "slugs": [
+    "marco-rubio"
+   ],
+   "title": "Marco Rubio"
+  },
+  {
+   "cosa": "Difende Huang su Truth Social (lo paragona a Babe Ruth) e vuole chiudere il caso, mentre i senatori repubblicani autorizzano un mandato di comparizione per Howard Lutnick. Nelle tre settimane dopo il voto la sua macchina ha raccolto altri 1,5 milioni di dollari dai piccoli donatori (POLITICO). Il 5 dicembre primo presidente in carica al Reagan National Defense Forum; nomina Mike Waltz portavoce della Casa Bianca dal 1° gennaio.",
+   "fonti": [
+    {
+     "label": "Boston Globe – Huang al Senato, cronaca (3 dic)",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+    },
+    {
+     "label": "Magica – Huang, Vance e la data del 17 dicembre per Lutnick (4 dic)",
+     "url": "https://magica.com/news/huang-says-vance-offered-nvidia-board-administration-access"
+    }
+   ],
+   "names": [
+    "Donald Trump"
+   ],
+   "party": "R",
+   "perche": "Nonostante l'impopolarità, oltre tre quarti dei repubblicani lo indicano come leader del partito (POLITICO Poll): «Sarà difficile per chiunque uscire dalla sua ombra» (Doug Heye).",
+   "slugs": [
+    "donald-trump"
+   ],
+   "title": "Donald Trump"
+  },
+  {
+   "cosa": "Annunciato come ospite principale dell'evento natalizio della New Hampshire Federation of Republican Women a inizio dicembre.",
+   "fonti": [
+    {
+     "label": "Political.org – Booker in South Carolina, Rick Scott in New Hampshire (29 nov)",
+     "url": "https://political.org/2026/11/29/2028-white-house-race-quietly-begins-booker-returns-to-south-carolina-rick-scott-heads-to-new-hampshire/"
+    },
+    {
+     "label": "Fox News – La corsa 2028 è già iniziata (29 nov)",
+     "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway"
+    }
+   ],
+   "names": [
+    "Rick Scott"
+   ],
+   "party": "R",
+   "perche": "Il primo repubblicano a presentarsi nello Stato delle prime primarie dopo il voto: un segnale di interesse per il 2028.",
+   "slugs": [
+    "rick-scott"
+   ],
+   "title": "Rick Scott"
+  }
+ ],
+ "date": "2026-12-06",
+ "headline": "Schumer lascia, AOC sotto pressione",
+ "period": "30 novembre – 6 dicembre 2026",
+ "prossima": [
+  {
+   "fonti": [],
+   "text": "Possibile briefing riservato di Huang al Congresso, mandati di comparizione per il board Nvidia, il comitato direttivo dei repubblicani della Camera sceglie chi guiderà il gruppo in commissione Giustizia; nuovo POLITICO Poll sui leader dei partiti.",
+   "when": "Settimana dell'8 dicembre"
+  },
+  {
+   "fonti": [],
+   "text": "Scadenza per il finanziamento del governo: rischio di chiusura parziale, legato ai limiti alla guerra con l'Iran.",
+   "when": "11 dicembre"
+  },
+  {
+   "fonti": [],
+   "text": "Chiusura delle iscrizioni Obamacare per il 2027, con i nuovi controlli d'identità; data indicativa anche per AmericaFest di Turning Point a Phoenix con Vance (vedi edizione precedente).",
+   "when": "15 dicembre"
+  },
+  {
+   "fonti": [
+    {
+     "label": "Magica – Huang, Vance e la data del 17 dicembre per Lutnick (4 dic)",
+     "url": "https://magica.com/news/huang-says-vance-offered-nvidia-board-administration-access"
+    }
+   ],
+   "text": "Howard Lutnick testimonia in pubblico davanti alla commissione Banche del Senato sul caso Nvidia.",
+   "when": "17 dicembre"
+  }
+ ],
+ "punti": [
+  {
+   "fonti": [
+    {
+     "label": "NPR – Schumer si ritira a fine 2028 (6 dic)",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+    },
+    {
+     "label": "NBC News – Schumer non si ricandida (6 dic)",
+     "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
+    },
+    {
+     "label": "POLITICO – ‘Sen. AOC’: il ritiro di Schumer (6 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/sen-aoc-schumer-retirement-avoids-153812194.html"
+    },
+    {
+     "label": "Reuters – Schumer lascia nel 2028 (6 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/senator-chuck-schumer-retire-2028-100935011.html"
+    },
+    {
+     "label": "CNBC – Schumer e la scelta di AOC (6 dic)",
+     "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+    }
+   ],
+   "text": "Domenica 6 dicembre Chuck Schumer (76 anni) ha annunciato che nel 2028 non correrà per il sesto mandato: guiderà la nuova maggioranza da 56 seggi fino a fine legislatura. Il seggio di New York diventa il primo libero dal 2000 e mette Alexandria Ocasio-Cortez davanti alla scelta tra Senato e Casa Bianca; Pat Ryan si dice «seriamente interessato» se lei rinuncia.",
+   "title": "Schumer non si ricandida, il Senato si apre"
+  },
+  {
+   "fonti": [
+    {
+     "label": "TNND/KOMO – Vance a Samford (1 dic)",
+     "url": "https://komonews.com/news/nation-world/jd-vance-samford-university-alabama-american-democracy-midterm-elections-2028-donald-trump-republican-party"
+    },
+    {
+     "label": "Reuters via Cyprus Mail – Vance traccia il pitch 2028 (2 dic)",
+     "url": "https://cyprus-mail.com/2026/12/02/vance-lays-out-early-2028-pitch-signalling-path-beyond-trump"
+    },
+    {
+     "label": "Chris Cillizza – Il discorso da candidato di Vance (2 dic)",
+     "url": "https://chriscillizza.substack.com/p/jd-vance-just-gave-a-major-2028-campaign"
+    }
+   ],
+   "text": "Il 1° dicembre a Birmingham (Alabama), primo discorso politico dopo il voto di metà mandato: il vicepresidente rimprovera al Gop di aver snobbato la sanità («se dici che solo un comunista abbasserà i premi, prima o poi eleggeranno un comunista») e propone tetto ai tassi delle carte di credito, credito d'imposta per i caregiver, sussidi sanitari diretti. Letto come il primo pitch per il 2028.",
+   "title": "Vance a Samford prova a uscire dall'ombra"
+  },
+  {
+   "fonti": [
+    {
+     "label": "IBTimes UK – Huang al Senato: «Vance mi ha chiamato» (3 dic)",
+     "url": "https://www.ibtimes.co.uk/jensen-huang-jd-vance-nvidia-return-assurances-1836554"
+    },
+    {
+     "label": "Axios – Khanna: Vance chiamò il board Nvidia (2 dic)",
+     "url": "https://axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+    },
+    {
+     "label": "Political Wire – «Vance gets veeped» (4 dic)",
+     "url": "https://politicalwire.com/2026/12/04/vance-gets-veeped/"
+    }
+   ],
+   "text": "Il 3 dicembre Jensen Huang ha detto al Senato che Vance lo chiamò offrendo al board Nvidia garanzie dell'amministrazione sul suo ritorno; due giorni prima Ro Khanna aveva riferito che Vance avrebbe chiamato direttamente il board. Per POLITICO è il rischio di un «momento Kamala Harris»: un incarico ingrato affidato dal presidente che diventa zavorra.",
+   "title": "Il caso Nvidia arriva a Vance"
+  },
+  {
+   "fonti": [
+    {
+     "label": "POLITICO via Yahoo – Beshear chiede al DNC di cambiare il pledge (5 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html"
+    },
+    {
+     "label": "Kentucky Lantern – Heckbent, il PAC di Beshear, e il pledge DNC (dic)",
+     "url": "https://www.newsfromthestates.com/node/439968"
+    },
+    {
+     "label": "Axios – Il DNC limita i legami con i super PAC (23 nov)",
+     "url": "https://axios.com/2026/11/23/dnc-super-pacs-limits-2028-primary"
+    }
+   ],
+   "text": "Alla riunione dei governatori democratici ad Asheville (Carolina del Nord) Andy Beshear ha chiesto al DNC di «cambiare» il pledge richiesto ai candidati per accedere ai dibattiti, perché penalizza i governatori rispetto a chi ha già milioni in conti federali; anche Katie Hobbs chiede «parità». Il DNC risponde che le regole sono definitive.",
+   "title": "Beshear sfida il DNC sul patto anti-super PAC"
+  },
+  {
+   "fonti": [
+    {
+     "label": "Yahoo News – Schumer, il voto 38-12 e il ritiro (6 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/sen-chuck-schumer-76-announces-174100866.html"
+    },
+    {
+     "label": "Chris Cillizza – Il discorso da candidato di Vance (2 dic)",
+     "url": "https://chriscillizza.substack.com/p/jd-vance-just-gave-a-major-2028-campaign"
+    }
+   ],
+   "text": "Il 1° dicembre Schumer ha battuto Chris Van Hollen 38 a 12 per la guida dei democratici al Senato; Jon Ossoff si è astenuto. È la più ampia protesta contro un leader democratico al Senato da decenni e ha preparato il terreno all'annuncio di domenica.",
+   "title": "Schumer confermato, ma 14 senatori dissentono"
+  }
+ ],
+ "regole": {
+  "items": [
+   {
+    "cosa": "Il DNC chiede ai candidati, come condizione per i 12 dibattiti a partire da giugno 2027, di sottoscrivere un impegno contro la pubblicità dei super PAC e il denaro oscuro. Beshear e Hobbs ad Asheville chiedono di cambiarlo; un dirigente del DNC ribadisce che le regole sono definitive.",
+    "fonti": [
+     {
+      "label": "POLITICO via Yahoo – Beshear chiede al DNC di cambiare il pledge (5 dic)",
+      "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html"
+     },
+     {
+      "label": "Axios – Il DNC limita i legami con i super PAC (23 nov)",
+      "url": "https://axios.com/2026/11/23/dnc-super-pacs-limits-2028-primary"
+     },
+     {
+      "label": "ABC/GMA – 12 dibattiti dal giugno 2027 (23 nov)",
+      "url": "https://www.goodmorningamerica.com/news/story/democrats-holding-12-debates-2028-cycle-requiring-candidates-138321896"
+     }
+    ],
+    "perche": "È la prima regola della primaria contestata da un candidato: i governatori temono lo svantaggio rispetto ai parlamentari che possono trasferire fondi dai conti federali.",
+    "title": "Il pledge anti-super PAC del DNC resta"
+   },
+   {
+    "cosa": "Il governatore eletto Rob Sand ad Asheville: l'Iowa «dovrebbe andare per primo». Ipotizza di ripetere la procedura per corrispondenza del 2024 per conciliare legge statale e calendario DNC, ma ammette di non aver parlato con il DNC. Il calendario democratico apre con il South Carolina.",
+    "fonti": [
+     {
+      "label": "AP via KTTC – Il DNC all'Iowa: non sarete primi (16 ago)",
+      "url": "https://www.kttc.com/2026/08/16/national-democratic-party-leaders-officially-tell-iowa-they-dont-get-be-first-2028/"
+     },
+     {
+      "label": "NOTUS – L'Iowa e il caucus «ribelle»",
+      "url": "https://www.notus.org/2028-election/iowa-democrats-rogue-2028-caucus"
+     }
+    ],
+    "perche": "Un nuovo governatore democratico in Iowa riapre la partita del calendario che il DNC considerava chiusa ad agosto.",
+    "title": "L'Iowa insiste per votare per primo"
+   }
+  ]
+ },
+ "soldi": {
+  "items": [
+   {
+    "cosa": "Beshear contesta il pledge del DNC; il Kentucky Lantern ricostruisce le entrate di Heckbent, uno dei due veicoli politici creati da Beshear dopo la rielezione del 2023.",
+    "fonti": [
+     {
+      "label": "POLITICO via Yahoo – Beshear chiede al DNC di cambiare il pledge (5 dic)",
+      "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html"
+     },
+     {
+      "label": "Kentucky Lantern – Heckbent, il PAC di Beshear, e il pledge DNC (dic)",
+      "url": "https://www.newsfromthestates.com/node/439968"
+     }
+    ],
+    "perche": "Il pledge cambia la geografia dei soldi: penalizza chi si appoggia a PAC e organizzazioni esterne e premia chi ha già cassa federale.",
+    "title": "Governatori contro il tetto sui super PAC"
+   },
+   {
+    "cosa": "Il PAC indipendente Run AOC ha lanciato il 2 dicembre uno spot per convincere Ocasio-Cortez a candidarsi alla presidenza.",
+    "fonti": [
+     {
+      "label": "Spectrum News – Il PAC che spinge AOC alla Casa Bianca (2 dic)",
+      "url": "https://spectrumnews1.com/ky/louisville/politics/2026/12/02/pac-rep--alexandria-ocasio-cortez-presidential-run"
+     },
+     {
+      "label": "JoeMyGod – Run AOC lancia lo spot (2 dic)",
+      "url": "https://www.joemygod.com/2026/12/new-pac-launches-push-for-aoc-to-seek-presidency/"
+     }
+    ],
+    "perche": "Il primo denaro esterno speso per orientare la scelta di un potenziale candidato, proprio mentre il DNC prova a escludere i super PAC dalla primaria.",
+    "title": "Run AOC compra spazi per spingere Ocasio-Cortez"
+   }
+  ]
+ },
+ "sondaggi": {
+  "items": [
+   {
+    "cosa": "In settimana non abbiamo trovato nuove rilevazioni sulle primarie 2028 con percentuali complete pubblicate dagli istituti. Strength In Numbers ha rianalizzato il sondaggio Verasight dell'11-13 novembre (1.528 adulti) sulle seconde scelte: Buttigieg è il democratico più nominato (27% di chi nomina qualcuno), Rubio è nominato dal 62% dei repubblicani che indicano un nome. Il POLITICO Poll mensile conferma l'assenza di un leader democratico riconosciuto (Harris al 15-20%). Il tracker Prolific è stato aggiornato il 3 dicembre, ma le cifre non sono leggibili dalla pagina.",
+    "fonti": [
+     {
+      "label": "G. Elliott Morris – La mappa delle seconde scelte (30 nov)",
+      "url": "https://www.gelliottmorris.com/p/2026-11-30-2028-democratic-republican-primary-clusters"
+     },
+     {
+      "label": "Strength In Numbers/Verasight – topline e metodo",
+      "url": "https://www.gelliottmorris.com/poll"
+     },
+     {
+      "label": "Prolific – Tracker primarie D 2028 (agg. 3 dic)",
+      "url": "https://www.prolific.com/polling/tracker-2028-democratic-primary"
+     }
+    ],
+    "perche": "La mappa delle seconde scelte mostra un campo democratico aperto al centro e un campo repubblicano con un unico perno, Rubio, più che un duello Vance-Rubio.",
+    "title": "Nessun nuovo sondaggio con cifre complete verificabili"
+   }
+  ]
+ },
+ "termometro": {
+  "D": [
+   {
+    "name": "Alexandria Ocasio-Cortez",
+    "note": "Il ritiro di Schumer le dà due strade aperte; spot di Run AOC e indice di «ponte» più alto.",
+    "slug": "alexandria-ocasio-cortez",
+    "trend": "up"
+   },
+   {
+    "name": "Jon Ossoff",
+    "note": "Il più centrale nella mappa delle seconde scelte, nonostante l'astensione discussa.",
+    "slug": "jon-ossoff",
+    "trend": "up"
+   },
+   {
+    "name": "Mikie Sherrill",
+    "note": "Non chiude la porta e trova sponde tra i donatori.",
+    "slug": "mikie-sherrill",
+    "trend": "up"
+   },
+   {
+    "name": "Chris Van Hollen",
+    "note": "Sconfitto 38-12, ma ora in corsa per la successione a leader.",
+    "slug": "chris-van-hollen",
+    "trend": "eq"
+   },
+   {
+    "name": "Andy Beshear",
+    "note": "Visibile nella battaglia sul pledge, ma la ferita con i latinos texani resta.",
+    "slug": "andy-beshear",
+    "trend": "down"
+   },
+   {
+    "name": "Kamala Harris",
+    "note": "Notorietà alta, poche seconde scelte: non fa da ponte.",
+    "slug": "kamala-harris",
+    "trend": "down"
+   }
+  ],
+  "R": [
+   {
+    "name": "Marco Rubio",
+    "note": "Centro indiscusso della mappa repubblicana.",
+    "slug": "marco-rubio",
+    "trend": "up"
+   },
+   {
+    "name": "Rick Scott",
+    "note": "Primo repubblicano annunciato in New Hampshire.",
+    "slug": "rick-scott",
+    "trend": "up"
+   },
+   {
+    "name": "Donald Trump",
+    "note": "Impopolare ma ancora leader e macchina da soldi.",
+    "slug": "donald-trump",
+    "trend": "eq"
+   },
+   {
+    "name": "JD Vance",
+    "note": "Il discorso di Samford è oscurato dal caso Nvidia.",
+    "slug": "jd-vance",
+    "trend": "down"
+   }
+  ]
+ },
+ "viaggi": [
+  {
+   "dateEnd": "",
+   "dateLabel": "",
+   "dateStart": "2026-12-01",
+   "fonti": [
+    {
+     "label": "TNND/KOMO – Vance a Samford (1 dic)",
+     "url": "https://komonews.com/news/nation-world/jd-vance-samford-university-alabama-american-democracy-midterm-elections-2028-donald-trump-republican-party"
+    },
+    {
+     "label": "Baptist News – Vance, fede e populismo (2 dic)",
+     "url": "https://baptistnews.com/article/at-samford-vance-touts-faith-as-fuel-for-magas-populist-agenda/"
+    }
+   ],
+   "luogo": "Birmingham (Homewood)",
+   "name": "JD Vance",
+   "nota": "Discorso alla Samford University, università battista: il primo pitch post-voto per il 2028.",
+   "paese": "Stati Uniti",
+   "party": "R",
+   "slug": "jd-vance",
+   "stato": "fatto",
+   "tipo": "Evento di movimento",
+   "usState": "AL"
+  },
+  {
+   "dateEnd": "2026-12-05",
+   "dateLabel": "",
+   "dateStart": "2026-12-04",
+   "fonti": [
+    {
+     "label": "POLITICO via Yahoo – Beshear chiede al DNC di cambiare il pledge (5 dic)",
+     "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html"
+    },
+    {
+     "label": "Yahoo News – Hobbs nuova presidente della DGA (5 dic)",
+     "url": "https://yahoo.com/news/politics/articles/exclusive-katie-hobbs-outlines-plan-233724498.html"
+    }
+   ],
+   "luogo": "Asheville",
+   "name": "Andy Beshear",
+   "nota": "Riunione invernale della DGA, ultima da presidente: attacco al pledge del DNC e difesa della strategia in Texas.",
+   "paese": "Stati Uniti",
+   "party": "D",
+   "slug": "andy-beshear",
+   "stato": "fatto",
+   "tipo": "Evento di partito",
+   "usState": "NC"
+  },
+  {
+   "dateEnd": "",
+   "dateLabel": "inizio dicembre",
+   "dateStart": "2026-12-07",
+   "fonti": [
+    {
+     "label": "Political.org – Booker in South Carolina, Rick Scott in New Hampshire (29 nov)",
+     "url": "https://political.org/2026/11/29/2028-white-house-race-quietly-begins-booker-returns-to-south-carolina-rick-scott-heads-to-new-hampshire/"
+    },
+    {
+     "label": "Fox News – La corsa 2028 è già iniziata (29 nov)",
+     "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway"
+    }
+   ],
+   "luogo": "",
+   "name": "Rick Scott",
+   "nota": "Evento natalizio della New Hampshire Federation of Republican Women.",
+   "paese": "Stati Uniti",
+   "party": "R",
+   "slug": "rick-scott",
+   "stato": "annunciato",
+   "tipo": "Stato chiave",
+   "usState": "NH"
+  }
+ ]
+}
