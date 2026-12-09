@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-09",
+ "speciale": true,
+ "period": "",
+ "headline": "AOC sceglie il Senato",
+ "intro": "Alexandria Ocasio-Cortez ha deciso: nel 2028 corre per il seggio di Chuck Schumer, non per la Casa Bianca. È la scelta che più di ogni altra rimescola la primaria democratica: toglie dal campo la candidata più forte della sinistra e lascia la corsia progressista senza un leader naturale.",
+ "punti": [
+  {
+   "title": "AOC corre per il Senato, non per la Casa Bianca",
+   "text": "Martedì 8 dicembre, due giorni dopo l'annuncio del ritiro di Schumer, Ocasio-Cortez ha dichiarato in un video di circa quattro minuti, girato in un locale di Jackson Heights nel Queens, l'intenzione di candidarsi al Senato nel 2028. La decisione chiude ogni ipotesi di candidatura presidenziale. Il video ha superato i 10 milioni di visualizzazioni su X in poche ore.",
+   "fonti": [
+    {
+     "label": "CNBC/Reuters – Ocasio-Cortez lancia la corsa per il seggio di Schumer (8 dic)",
+     "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html"
+    },
+    {
+     "label": "C-SPAN – il video dell'annuncio (8 dic)",
+     "url": "https://www.c-span.org/program/vignette/rep-alexandria-ocasio-cortez-d-ny-announces-2028-senate-bid/688698"
+    },
+    {
+     "label": "NBC News – AOC annuncia la corsa al Senato (8 dic)",
+     "url": "https://www.nbcnews.com/now/video/rep-alexandria-ocasio-cortez-announces-plan-to-run-for-senate-in-2028-274856005768"
+    },
+    {
+     "label": "Latin Times – AOC sceglie il Senato e sgombera il campo (8 dic)",
+     "url": "https://www.latintimes.com/ocasio-cortez-2028-senate-run-schumer-seat-602436"
+    }
+   ]
+  },
+  {
+   "title": "A New York il campo si sgombera",
+   "text": "Kirsten Gillibrand, che guida la campagna dei senatori democratici, le ha dato subito il suo pieno sostegno; Schumer l'ha definita una grande futura senatrice. Warren e Van Hollen si erano esposti già domenica. Secondo POLITICO, Pat Ryan, Ritchie Torres e Letitia James sono orientati a restare fuori. Un sondaggio Siena le attribuisce un gradimento di 64-21 tra gli elettori democratici di New York, ma solo 41-40 sul totale degli elettori registrati.",
+   "fonti": [
+    {
+     "label": "Bloomberg Government – Warren e Van Hollen con AOC per il seggio di Schumer (6 dic)",
+     "url": "https://news.bgov.com/bloomberg-government-news/ocasio-cortez-gets-warren-van-hollen-backing-for-schumers-seat"
+    },
+    {
+     "label": "Latin Times – i primi endorsement (8 dic)",
+     "url": "https://www.latintimes.com/ocasio-cortez-2028-senate-run-schumer-seat-602436"
+    }
+   ]
+  },
+  {
+   "title": "La corsia progressista resta senza leader",
+   "text": "Per la sinistra democratica è una doccia fredda: il Washington Post osserva che restano opzioni divisive o deboli. Ro Khanna è sotto tiro per patrimonio e operazioni in borsa, JB Pritzker è un miliardario, Chris Van Hollen ha escluso la corsa, Abdul El-Sayed parte con gli stessi limiti della sua campagna in Michigan. Nessuno ha la presa di AOC sulla base né il rispetto che riscuote tra i moderati.",
+   "fonti": [
+    {
+     "label": "Washington Post – La scelta di AOC frammenta la strada progressista verso la presidenza (8 dic)",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/"
+    },
+    {
+     "label": "Washington Post Early Brief (9 dic)",
+     "url": "https://www.washingtonpost.com/politics/2026/12/09/how-aocs-senate-decision-threatens-progressive-path-presidency/"
+    }
+   ]
+  },
+  {
+   "title": "Dove vanno i suoi elettori",
+   "text": "G. Elliott Morris ha riletto il sondaggio Strength In Numbers/Verasight di novembre: tra chi indicava AOC come prima scelta, le seconde scelte più citate sono Jon Ossoff (12%), Pete Buttigieg (12%) e Gavin Newsom (11%), poi Bernie Sanders (9%) e Kamala Harris (6%). Il campione è minimo (45 persone) e il 40% non fa un altro nome. Per Morris il beneficiario più probabile è Buttigieg, ma la corsa resta apertissima.",
+   "fonti": [
+    {
+     "label": "Strength In Numbers – AOC non corre: chi prende i suoi voti? (9 dic)",
+     "url": "https://www.gelliottmorris.com/p/2026-12-09-aoc-primary-voters-second-choice"
+    }
+   ]
+  },
+  {
+   "title": "Il gruppone si prepara a partire",
+   "text": "Secondo Dan Pfeiffer, Beshear, Buttigieg, Newsom, Pritzker, Booker, Kelly, Shapiro e Khanna hanno già deciso e scelgono solo il momento dell'annuncio; gli indecisi veri erano AOC, Harris e Ossoff. Elissa Slotkin invoca una primaria «grande e affollata» senza dire se ci sarà. Con AOC fuori, gli annunci possono arrivare prima.",
+   "fonti": [
+    {
+     "label": "The Message Box – Come la scelta di AOC ridisegna il campo 2028 (8 dic)",
+     "url": "https://www.messageboxnews.com/p/how-aocs-decision-reshapes-the-2028"
+    },
+    {
+     "label": "Chris Cillizza – AOC corre per il Senato, il 2028 diventa più interessante (8 dic)",
+     "url": "https://chriscillizza.substack.com/p/aoc-is-running-for-senate-the-2028"
+    }
+   ]
+  }
+ ],
+ "candidati": [
+  {
+   "party": "D",
+   "title": "Alexandria Ocasio-Cortez",
+   "slugs": [
+    "alexandria-ocasio-cortez"
+   ],
+   "names": [
+    "Alexandria Ocasio-Cortez"
+   ],
+   "cosa": "Annuncia la candidatura al Senato per il 2028 e rinuncia alla corsa presidenziale. Entrerebbe in Senato nel 2029 accanto a Sanders, Warren e ai neoeletti El-Sayed, Jackson e Flanagan. David Weigel (Semafor) ricorda che era sempre stata una candidata presidenziale riluttante.",
+   "perche": "Esce la candidata con più seguito a sinistra e più riconoscibilità. Resta però decisiva: il suo endorsement sarà conteso e la sua campagna a New York diventerà una tappa obbligata per i candidati alla Casa Bianca. Chi spera in un ripensamento esiste (il PCCC), ma la scelta appare netta.",
+   "fonti": [
+    {
+     "label": "CNBC/Reuters (8 dic)",
+     "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html"
+    },
+    {
+     "label": "Philadelphia Inquirer – il dilemma di AOC dopo il ritiro di Schumer (7 dic)",
+     "url": "https://www.inquirer.com/politics/nation/alexandria-ocasio-cortez-chuck-schumer-20261207.html"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Ro Khanna",
+   "slugs": [
+    "ro-khanna"
+   ],
+   "names": [
+    "Ro Khanna"
+   ],
+   "cosa": "Lo stesso giorno dell'annuncio di AOC diffonde un manifesto di politica estera. A Denver, a novembre, aveva chiesto al prossimo presidente democratico di dire no a nuove guerre all'estero.",
+   "perche": "POLITICO lo indica come vincitore immediato: ha già occupato la corsia progressista. Ma il Washington Post ricorda le critiche per patrimonio e operazioni in borsa: deve dimostrare di poter unire la sinistra che AOC teneva insieme.",
+   "fonti": [
+    {
+     "label": "Washington Post – Khanna, il deputato con più operazioni in borsa (30 nov)",
+     "url": "https://www.washingtonpost.com/politics/2026/11/30/ro-khanna-disclosed-more-stock-trades-than-any-other-congress-member/"
+    },
+    {
+     "label": "Common Dreams – Khanna: «Basta guerre all'estero» (13 nov)",
+     "url": "https://www.commondreams.org/news/khanna-foreign-wars"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Pete Buttigieg, Jon Ossoff, Gavin Newsom",
+   "slugs": [
+    "pete-buttigieg",
+    "jon-ossoff",
+    "gavin-newsom"
+   ],
+   "names": [
+    "Pete Buttigieg",
+    "Jon Ossoff",
+    "Gavin Newsom"
+   ],
+   "cosa": "Sono le seconde scelte più citate dagli elettori di AOC nel sondaggio Strength In Numbers. Newsom l'ha salutata come «coraggiosa e coerente».",
+   "perche": "Buttigieg va bene tra i più liberal e gli indipendenti, Ossoff è il nome più trasversale. Il bacino di AOC, giovane e molto progressista, non ha però un erede naturale: chi lo intercetta per primo può staccarsi in un campo affollato.",
+   "fonti": [
+    {
+     "label": "Strength In Numbers (9 dic)",
+     "url": "https://www.gelliottmorris.com/p/2026-12-09-aoc-primary-voters-second-choice"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "JB Pritzker",
+   "slugs": [
+    "jb-pritzker"
+   ],
+   "names": [
+    "JB Pritzker"
+   ],
+   "cosa": "Elogia AOC come una delle voci più forti per le famiglie dei lavoratori. Da tempo corteggia la sinistra del partito.",
+   "perche": "Può provare a occupare lo spazio lasciato libero, ma il Washington Post ricorda che resta l'erede miliardario della catena Hyatt: un profilo difficile da vendere alla base progressista.",
+   "fonti": [
+    {
+     "label": "Washington Post (8 dic)",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Elissa Slotkin",
+   "slugs": [
+    "elissa-slotkin"
+   ],
+   "names": [
+    "Elissa Slotkin"
+   ],
+   "cosa": "All'evento Semafor dell'8 dicembre chiede una primaria «grande e affollata» e dice che il candidato del partito «non deve per forza essere» lei, senza escludere la corsa. Chiede anche un dibattito aperto sul successore di Schumer alla guida dei senatori democratici.",
+   "perche": "Con AOC fuori, Semafor prevede più attenzione sulla senatrice del Michigan, profilo moderato da Stato in bilico.",
+   "fonti": []
+  },
+  {
+   "party": "D",
+   "title": "Abdul El-Sayed, Chris Van Hollen",
+   "slugs": [
+    "abdul-el-sayed",
+    "chris-van-hollen"
+   ],
+   "names": [
+    "Abdul El-Sayed",
+    "Chris Van Hollen"
+   ],
+   "cosa": "Tornano nel toto-nomi progressista. Van Hollen ha escluso la corsa presidenziale ma sembra tenersi aperte le opzioni; per El-Sayed, secondo il PCCC, le probabilità passano da zero «a forse il 2%».",
+   "perche": "Sono il segnale di quanto sia sottile la panchina della sinistra senza AOC.",
+   "fonti": [
+    {
+     "label": "Washington Post (8 dic)",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/"
+    }
+   ]
+  }
+ ],
+ "viaggi": [],
+ "termometro": {},
+ "regole": {
+  "items": [
+   {
+    "title": "La corsa per il seggio di Schumer",
+    "cosa": "La primaria democratica per il Senato a New York si decide nel 2028. Dopo l'annuncio di AOC i possibili sfidanti (Pat Ryan, Ritchie Torres, Letitia James) sembrano orientati a farsi da parte. Si apre anche la corsa per il suo seggio alla Camera (Bronx-Queens): lo stratega Peter Kauffmann ci sta pensando.",
+    "perche": "Una primaria al Senato senza vera competizione libera AOC per fare campagna nazionale e per giocare da kingmaker nella corsa presidenziale.",
+    "fonti": [
+     {
+      "label": "Daily Beast – i nomi in corsa per il seggio di Schumer",
+      "url": "https://www.thedailybeast.com/wild-cards-surface-in-scramble-for-schumers-seat"
+     }
+    ]
+   },
+   {
+    "title": "Chi guiderà i senatori democratici dopo Schumer",
+    "cosa": "Con Schumer in uscita alla fine del 2028, i senatori progressisti (Sanders, Warren, Merkley e i neoeletti) dovranno scegliere un nuovo leader. Slotkin chiede un dibattito aperto.",
+    "perche": "AOC arriverebbe in Senato proprio nella fase della successione: la sua scelta pesa anche sugli equilibri interni del partito.",
+    "fonti": []
+   }
+  ]
+ },
+ "soldi": {
+  "items": []
+ },
+ "sondaggi": {
+  "items": [
+   {
+    "title": "Le seconde scelte degli elettori di AOC",
+    "cosa": "Sondaggio Strength In Numbers/Verasight, 11-13 novembre 2026, domanda aperta. Tra chi sceglieva AOC: Ossoff 12%, Buttigieg 12%, Newsom 11%, Sanders 9%, Harris 6%. Su 45 risposte, il 40% non indica nessun altro nome. Tra gli elettori sotto i 45 anni, nella domanda a lista, Harris era al 21% dietro AOC (25%).",
+    "perche": "Il campione è piccolo e il dato è solo indicativo, ma conferma che non c'è un erede naturale del suo elettorato.",
+    "fonti": [
+     {
+      "label": "Strength In Numbers (9 dic)",
+      "url": "https://www.gelliottmorris.com/p/2026-12-09-aoc-primary-voters-second-choice"
+     }
+    ]
+   },
+   {
+    "title": "AOC a New York: forte tra i democratici, in parità sul totale",
+    "cosa": "Secondo un sondaggio Siena citato da POLITICO, AOC ha un gradimento di 64-21 tra gli elettori democratici registrati dello Stato, ma solo 41-40 sul totale.",
+    "perche": "La primaria è in discesa, l'elezione generale nel 2028 un po' meno, anche se New York resta uno Stato democratico.",
+    "fonti": []
+   }
+  ]
+ },
+ "prossima": [
+  {
+   "when": "Prossime settimane",
+   "text": "Possibili primi annunci di candidatura presidenziale tra i democratici che, secondo Dan Pfeiffer, hanno già deciso (Beshear, Buttigieg, Newsom, Pritzker, Booker, Kelly, Shapiro, Khanna).",
+   "fonti": [
+    {
+     "label": "The Message Box (8 dic)",
+     "url": "https://www.messageboxnews.com/p/how-aocs-decision-reshapes-the-2028"
+    }
+   ]
+  },
+  {
+   "when": "Gennaio 2027",
+   "text": "Si insedia il nuovo Congresso, con 56 seggi democratici al Senato: AOC fa la sua campagna da deputata, mentre cresce il dibattito sulla successione a Schumer.",
+   "fonti": [
+    {
+     "label": "IBTimes – AOC davanti alla scelta Senato o Casa Bianca (dic)",
+     "url": "https://www.ibtimes.co.uk/ambition-change-this-country-aoc-faces-2028-senate-white-house-choice-schumer-plans-exit-1837173"
+    }
+   ]
+  }
+ ]
+}

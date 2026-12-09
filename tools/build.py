@@ -275,10 +275,15 @@ def tiles(counts, cls_for=None, clickable=False, small=False):
     return '<div class="tiles%s"%s>%s</div>' % (" sm" if small else "", ' role="group" aria-label="Mappa degli Stati visitati"' if clickable else ' aria-hidden="true"', "".join(out))
 
 # ---------------------------------------------------------------- pagina
+def is_sp(e):
+    """Edizione speciale: fuori dal ciclo settimanale (niente termometro proprio)."""
+    return bool(e and e.get("speciale"))
+
 class Site:
     def __init__(self, eds, polls):
         self.eds, self.polls = eds, polls
         self.latest = eds[0] if eds else None
+        self.latest_week = next((e for e in eds if not is_sp(e)), None)  # ultima edizione settimanale
         self.C = build_index(eds, polls)
         self.pages = []  # (path, lastmod)
         self.ver = ""
@@ -372,9 +377,29 @@ class Site:
             sec.append('<section class="s" id="%s"><h2>%s</h2>%s<div class="prose">%s</div><p class="note"><a href="/temi/%s/">Tutte le voci su: %s</a></p></section>' % (k, l, extra, items_html(e.get(k)), k, l.lower()))
         prossima = "".join('<tr><td class="when">%s</td><td>%s%s</td></tr>' % (esc(p.get("when")), esc(p.get("text")), fonti(p.get("fonti"))) for p in e.get("prossima") or [])
         pager = '<nav class="pager" aria-label="Altre edizioni"><span>%s</span><span>%s</span></nav>' % (
-            '<a href="%s">← %s</a>' % (ed_url(prev_e["date"]), "Edizione del " + fdate(prev_e["date"])) if prev_e else "",
-            '<a href="%s">%s →</a>' % (ed_url(next_e["date"]), "Edizione del " + fdate(next_e["date"])) if next_e else '<a href="/edizioni/">Tutte le edizioni →</a>')
-        body = (self.crumb_html(("Edizioni", "/edizioni/"), (fdate(d), ed_url(d)))
+            '<a href="%s">← %s</a>' % (ed_url(prev_e["date"]), ("Speciale del " if is_sp(prev_e) else "Edizione del ") + fdate(prev_e["date"])) if prev_e else "",
+            '<a href="%s">%s →</a>' % (ed_url(next_e["date"]), ("Speciale del " if is_sp(next_e) else "Edizione del ") + fdate(next_e["date"])) if next_e else '<a href="/edizioni/">Tutte le edizioni →</a>')
+        sp = is_sp(e)
+        if sp:
+            # edizione speciale: niente termometro, sezioni vuote omesse
+            sec = [x for k, x in zip(("regole", "soldi", "sondaggi"), sec) if (e.get(k) or {}).get("items") or (k == "sondaggi" and any(p.get("addedIn") == d for p in self.polls))]
+            head = '<article><p class="meta"><span class="pill">Edizione speciale</span> · <time datetime="%s">%s</time>%s</p><h1>%s</h1>' % (
+                d, fdate(d), (" · " + esc(e.get("period"))) if e.get("period") else "", esc(e.get("headline")))
+            intro = ('<p class="prose" style="font-size:19px">%s</p>' % esc(e.get("intro"))) if e.get("intro") else ""
+            parts = [(p, l, c) for p, l, c in (("D", "Democratici", "d"), ("R", "Repubblicani", "r")) if any(x.get("party") == p for x in e.get("candidati") or [])]
+            cols = "".join('<div id="%s"><h3 style="color:var(--%s)">%s</h3><div class="prose">%s</div></div>' % (l.lower(), c, l, byP(p)) for p, l, c in parts)
+            cand = ('<section class="s" id="candidati"><h2>I candidati</h2>%s</section>' % (('<div class="grid2">%s</div>' % cols) if len(parts) > 1 else cols)) if parts else ""
+            body = (self.crumb_html(("Edizioni", "/edizioni/"), (fdate(d), ed_url(d)))
+                    + head + intro
+                    + '<section class="s" id="punti" style="border-top:0"><h2>I punti chiave</h2><ol class="pts prose">%s</ol></section>' % punti
+                    + cand
+                    + (('<section class="s" id="viaggi"><h2>Viaggi e tappe</h2>%s<p class="note"><a href="/viaggi/">Mappa e storico dei viaggi</a></p></section>' % trip_rows(C, trips)) if trips else "")
+                    + "".join(sec)
+                    + (('<section class="s" id="prossima"><h2>Da seguire</h2><table class="prose"><tbody>%s</tbody></table></section>' % prossima) if prossima else "")
+                    + '<p class="note">Edizione speciale, fuori dal ciclo settimanale: il termometro resta quello dell’ultima edizione settimanale (<a href="/termometro/">vedi</a>).</p></article>'
+                    + pager)
+        else:
+            body = (self.crumb_html(("Edizioni", "/edizioni/"), (fdate(d), ed_url(d)))
                 + '<article><p class="meta">Edizione del <time datetime="%s">%s</time> · %s</p><h1>%s</h1>' % (d, fdate(d), esc(e.get("period")), esc(e.get("headline")))
                 + '<section class="s" id="punti" style="border-top:0"><h2>La settimana in cinque punti</h2><ol class="pts prose">%s</ol></section>' % punti
                 + '<section class="s" id="termometro"><h2>Chi sale, chi scende</h2>%s<p class="note"><a href="/termometro/">Il termometro nel tempo</a></p></section>' % board(C, e)
@@ -384,8 +409,9 @@ class Site:
                 + '<section class="s" id="prossima"><h2>Prossima settimana</h2><table class="prose"><tbody>%s</tbody></table></section></article>' % prossima
                 + pager)
         titles = [p.get("title", "").rstrip(".") for p in e.get("punti") or [] if p.get("title")]
-        desc = trunc("Road to 2028, edizione del %s (%s): %s." % (fdate(d), e.get("period", ""), "; ".join(titles[1:] if titles and titles[0] == e.get("headline") else titles)))
-        og = self.og_image("ed-" + d, e.get("headline", ""), "Edizione del " + fdate(d))
+        kind = "edizione speciale del" if sp else "edizione del"
+        desc = trunc("Road to 2028, %s %s%s: %s." % (kind, fdate(d), "" if sp and not e.get("period") else " (%s)" % e.get("period", ""), "; ".join(titles[1:] if titles and titles[0] == e.get("headline") else titles)))
+        og = self.og_image("ed-" + d, e.get("headline", ""), ("Edizione speciale · " if sp else "Edizione del ") + fdate(d))
         ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": trunc(e.get("headline"), 110), "description": desc,
                "datePublished": d + "T20:00:00+01:00", "dateModified": d + "T20:00:00+01:00", "inLanguage": "it-IT",
                "mainEntityOfPage": {"@type": "WebPage", "@id": SITE + ed_url(d)}, "url": SITE + ed_url(d),
@@ -393,13 +419,13 @@ class Site:
                "articleSection": "Elezioni USA 2028", "isAccessibleForFree": True,
                "about": [{"@type": "Person", "name": c["name"], "url": SITE + cand_url(s)} for s, c in self.C.items() if d in c["dates"]][:20]},
               self.crumbs(("Edizioni", "/edizioni/"), (fdate(d), ed_url(d)))]
-        self.write(ed_url(d), "%s – edizione del %s" % (e.get("headline"), fdate(d)), desc, body, "ultima" if e is self.latest else "", og=og, jsonld=ld, og_type="article", lastmod=d,
+        self.write(ed_url(d), "%s – %s %s" % (e.get("headline"), kind, fdate(d)), desc, body, "ultima" if e is self.latest else "", og=og, jsonld=ld, og_type="article", lastmod=d,
                    head_extra='<meta property="article:published_time" content="%sT20:00:00+01:00"><meta property="article:author" content="%s">' % (d, AUTHOR))
 
     def archive(self):
         rows = "".join('<tr><td class="when"><a href="%s">%s</a></td><td><a href="%s" style="color:var(--ink);text-decoration:none"><strong>%s</strong></a><br><span class="meta">%s</span></td><td class="meta">%s</td></tr>' % (
             ed_url(e["date"]), fdate(e["date"]), ed_url(e["date"]), esc(e.get("headline")),
-            esc(" · ".join(p.get("title", "").rstrip(".") for p in (e.get("punti") or [])[1:] if p.get("title"))), esc(e.get("period"))) for e in self.eds)
+            esc(" · ".join(p.get("title", "").rstrip(".") for p in (e.get("punti") or [])[1:] if p.get("title"))), "Edizione speciale" if is_sp(e) else esc(e.get("period"))) for e in self.eds)
         body = (self.crumb_html(("Edizioni", "/edizioni/")) + '<h1>Tutte le edizioni</h1><p class="meta">Il briefing settimanale sulla corsa alla Casa Bianca 2028, dalla più recente.</p>'
                 + '<div class="scroll"><table><thead><tr><th>Data</th><th>Fatto principale e altri punti</th><th>Periodo</th></tr></thead><tbody>%s</tbody></table></div>' % rows)
         self.write("/edizioni/", "Archivio delle edizioni", "Tutte le edizioni di Road to 2028, il briefing settimanale sulla corsa alla Casa Bianca 2028: candidati, regole, soldi, sondaggi e viaggi.",
@@ -469,13 +495,13 @@ class Site:
     # ------------------------------------------------ termometro
     def termometro(self):
         C = self.C
-        ds = sorted(e["date"] for e in self.eds)[-16:]
+        ds = sorted(e["date"] for e in self.eds if not is_sp(e))[-16:]
         def rows(p):
             return "".join('<tr><th scope="row" style="white-space:normal;font-size:15px;color:var(--ink)">%s</th>%s</tr>' % (
                 cname(C, c["slug"], c["name"], p), "".join('<td class="c %s" title="%s">%s</td>' % (esc(c["trends"][d].get("trend")), esc(c["trends"][d].get("note")), ARR.get(c["trends"][d].get("trend"))) if d in c["trends"] else '<td class="c eq">·</td>' for d in ds))
                 for c in sorted([c for c in C.values() if c["party"] == p and c["trends"]], key=lambda c: c["name"]))
         latest = ('<section class="s" style="border-top:0"><h2>Questa settimana</h2><p class="meta">Edizione del %s · <a href="%s#termometro">leggi l’edizione</a></p>%s</section>' % (
-            fdate(self.latest["date"]), ed_url(self.latest["date"]), board(C, self.latest))) if self.latest else ""
+            fdate(self.latest_week["date"]), ed_url(self.latest_week["date"]), board(C, self.latest_week))) if self.latest_week else ""
         hist = ('<section class="s"><h2>Settimana per settimana</h2><p class="meta">Chi sale e chi scende nelle ultime %d edizioni. Passa sopra una freccia per la motivazione, o apri la scheda del candidato.</p><div class="scroll"><table><thead><tr><th>Nome</th>%s</tr></thead><tbody>%s%s</tbody></table></div></section>' % (
             len(ds), "".join('<th><a href="%s#termometro">%s</a></th>' % (ed_url(d), fdate(d)) for d in ds), rows("D"), rows("R")))
         body = self.crumb_html(("Termometro", "/termometro/")) + "<h1>Termometro: chi sale e chi scende</h1>" + latest + hist
@@ -585,9 +611,12 @@ class Site:
         d = e["date"]
         heads = "".join('<li><a href="%s#punto-%d"><span>%s</span></a></li>' % (ed_url(d), i + 1, esc((p.get("title") or trunc(p.get("text"), 80)).rstrip(".")))
                         for i, p in enumerate(e.get("punti") or []))
-        hero_l = ('<div><p class="kick">Ultima edizione · %s</p><h1><a href="%s">%s</a></h1><p class="meta">Settimana %s</p><ol class="heads">%s</ol><a class="more" href="%s">Leggi l’edizione completa →</a> &nbsp;·&nbsp; <a class="more" href="/edizioni/">Archivio</a></div>'
-                  % (fdate(d), ed_url(d), esc(e.get("headline")), esc(e.get("period")), heads, ed_url(d)))
-        t = e.get("termometro") or {}
+        sp, w = is_sp(e), (self.latest_week or e)
+        hero_l = ('<div><p class="kick">%s · %s</p><h1><a href="%s">%s</a></h1><p class="meta">%s</p><ol class="heads">%s</ol><a class="more" href="%s">Leggi l’edizione completa →</a> &nbsp;·&nbsp; <a class="more" href="/edizioni/">Archivio</a></div>'
+                  % ("Edizione speciale" if sp else "Ultima edizione", fdate(d), ed_url(d), esc(e.get("headline")),
+                     ('Fuori dal ciclo settimanale · <a href="%s">ultima edizione settimanale (%s)</a>' % (ed_url(w["date"]), fdate(w["date"]))) if sp and w is not e else "Settimana " + esc(e.get("period")),
+                     heads, ed_url(d)))
+        t = w.get("termometro") or {}
         def mcol(p):
             return '<div class="%s"><h3>%s</h3><ul>%s</ul></div>' % (p, PARTY[p], "".join('<li><a href="%s"><b class="%s" aria-label="%s">%s</b>%s</a></li>' % (
                 cand_url(r["slug"]) if r.get("slug") in C else "/termometro/", esc(r.get("trend")), ARR_LABEL.get(r.get("trend"), ""), ARR.get(r.get("trend"), "="), esc(r.get("name"))) for r in t.get(p) or []))
@@ -606,7 +635,7 @@ class Site:
             boxes.append('<a class="pbox" href="/sondaggi/#corsa-approval"><h3>%s</h3><p class="meta">%s · %s</p><div class="nums">%s</div></a>' % (RACES["approval"], esc(p.get("pollster")), pdate(p), nums))
         polls_band = ('<section class="s"><div class="secthead"><h2>Gli ultimi numeri</h2><a class="more" href="/sondaggi/">Grafici e storico dei sondaggi →</a></div><div class="pband">%s</div></section>' % "".join(boxes)) if boxes else ""
         # mini-mappa viaggi della settimana
-        trips = sorted(e.get("viaggi") or [], key=lambda v: str(v.get("dateStart") or ""))
+        trips = sorted((e.get("viaggi") or (w.get("viaggi") if sp else None) or []), key=lambda v: str(v.get("dateStart") or ""))
         st_party, st_ann = {}, {}
         for v in trips:
             if v.get("usState"):
@@ -623,8 +652,9 @@ class Site:
         tl = "".join('<li><span class="when">%s</span><span>%s · %s%s</span></li>' % (tdate(v), cname(C, v.get("slug"), v.get("name"), v.get("party")), tplace(v), ' <span class="pill ann">annunciato</span>' if v.get("stato") == "annunciato" else "") for v in trips)
         viaggi_box = ('<div><div class="secthead"><h2>Viaggi della settimana</h2><a class="more" href="/viaggi/">Mappa completa →</a></div>%s%s<p class="note">Blu: democratici · rosso: repubblicani · tratteggio: viaggio annunciato.</p><ul class="tlist">%s</ul></div>' % (
             tiles({}, tcls, small=True), ('<div class="abroad"><span class="meta">All’estero:</span> ' + "".join('<span class="pill">%s</span>' % esc(a) for a in abroad) + "</div>") if abroad else "", tl)) if trips else '<div><h2>Viaggi della settimana</h2><p class="meta">Nessun viaggio registrato questa settimana. <a href="/viaggi/">Lo storico</a></p></div>'
-        agenda = "".join('<li><span class="when">%s</span><span>%s</span></li>' % (esc(p.get("when")), esc(p.get("text"))) for p in e.get("prossima") or [])
-        agenda_box = '<div><div class="secthead"><h2>Prossimi appuntamenti</h2><a class="more" href="%s#prossima">Con le fonti →</a></div><ul class="agenda">%s</ul></div>' % (ed_url(d), agenda or '<li class="meta">Nessun appuntamento segnalato.</li>')
+        ag_e = e if (e.get("prossima") or not sp) else w
+        agenda = "".join('<li><span class="when">%s</span><span>%s</span></li>' % (esc(p.get("when")), esc(p.get("text"))) for p in ag_e.get("prossima") or [])
+        agenda_box = '<div><div class="secthead"><h2>Prossimi appuntamenti</h2><a class="more" href="%s#prossima">Con le fonti →</a></div><ul class="agenda">%s</ul></div>' % (ed_url(ag_e["date"]), agenda or '<li class="meta">Nessun appuntamento segnalato.</li>')
         # griglia candidati
         def cgrid(p):
             return "".join('<a href="%s"><span class="party %s"></span>%s%s</a>' % (cand_url(c["slug"]), p, esc(c["name"]),
@@ -686,7 +716,7 @@ class Site:
         open(os.path.join(ROOT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls)
         open(os.path.join(ROOT, "robots.txt"), "w").write("User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
         items = "".join("<item><title>%s</title><link>%s%s</link><guid>%s%s</guid><pubDate>%s</pubDate><description>%s</description></item>\n" % (
-            esc(e.get("headline")), SITE, ed_url(e["date"]), SITE, ed_url(e["date"]), rfc822(e["date"]),
+            esc(("Edizione speciale: " if is_sp(e) else "") + str(e.get("headline"))), SITE, ed_url(e["date"]), SITE, ed_url(e["date"]), rfc822(e["date"]),
             esc("; ".join(p.get("title", "").rstrip(".") for p in e.get("punti") or [] if p.get("title")))) for e in self.eds[:20])
         open(os.path.join(ROOT, "feed.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>%s</title><link>%s/</link><description>%s</description><language>it</language>\n%s</channel></rss>\n' % (NAME, SITE, TAGLINE, items))
 
