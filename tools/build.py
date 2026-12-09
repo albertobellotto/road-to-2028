@@ -423,8 +423,9 @@ class Site:
                    head_extra='<meta property="article:published_time" content="%sT20:00:00+01:00"><meta property="article:author" content="%s">' % (d, AUTHOR))
 
     def archive(self):
-        rows = "".join('<tr><td class="when"><a href="%s">%s</a></td><td><a href="%s" style="color:var(--ink);text-decoration:none"><strong>%s</strong></a><br><span class="meta">%s</span></td><td class="meta">%s</td></tr>' % (
-            ed_url(e["date"]), fdate(e["date"]), ed_url(e["date"]), esc(e.get("headline")),
+        SP_TAG = '<span class="pill" style="background:var(--r);color:#fff;font-weight:700;margin-right:8px;vertical-align:2px">Edizione speciale</span>'
+        rows = "".join('<tr><td class="when"><a href="%s">%s</a></td><td>%s<a href="%s" style="color:var(--ink);text-decoration:none"><strong>%s</strong></a><br><span class="meta">%s</span></td><td class="meta">%s</td></tr>' % (
+            ed_url(e["date"]), fdate(e["date"]), SP_TAG if is_sp(e) else "", ed_url(e["date"]), esc(e.get("headline")),
             esc(" · ".join(p.get("title", "").rstrip(".") for p in (e.get("punti") or [])[1:] if p.get("title"))), "Edizione speciale" if is_sp(e) else esc(e.get("period"))) for e in self.eds)
         body = (self.crumb_html(("Edizioni", "/edizioni/")) + '<h1>Tutte le edizioni</h1><p class="meta">Il briefing settimanale sulla corsa alla Casa Bianca 2028, dalla più recente.</p>'
                 + '<div class="scroll"><table><thead><tr><th>Data</th><th>Fatto principale e altri punti</th><th>Periodo</th></tr></thead><tbody>%s</tbody></table></div>' % rows)
