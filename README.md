@@ -16,6 +16,7 @@ Il sito è fatto di pagine statiche generate da `tools/build.py` a partire dai d
   `cerca/`, `og/` (immagini per le anteprime social), `404.html`, `sitemap.xml`, `robots.txt`, `feed.xml`.
   Queste cartelle vengono rigenerate a ogni esecuzione: **non modificarle a mano**.
 - `assets/site.css` e `assets/site.js` – stile e interattività (grafici, mappa, filtri, ricerca).
+- `assets/fonts/` – Libre Franklin e Source Serif 4 (licenza OFL) serviti dal sito stesso: nessuna richiesta a Google Fonts.
 - `tools/fonts/` – Libre Franklin (licenza OFL) per disegnare le immagini di anteprima (serve Pillow).
 
 Dopo ogni modifica ai dati: `python3 tools/build.py`.
