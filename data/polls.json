@@ -507,5 +507,194 @@
     "url": "https://newsweek.com/donald-trump-approval-rating-changed-after-midterms-12765451"
    }
   ]
+ },
+ {
+  "id": "2026-12-07-emerson-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "Emerson College",
+  "fieldStart": "2026-12-06",
+  "fieldEnd": "2026-12-07",
+  "universe": "Elettori",
+  "sample": "1.000",
+  "moe": "±3,1",
+  "addedIn": "2026-12-13",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 35
+   },
+   {
+    "slug": "disapprova",
+    "name": "Disapprova",
+    "pct": 57
+   }
+  ],
+  "note": "Rilevato prima dell'annuncio di AOC (8 dicembre).",
+  "fonti": [
+   {
+    "label": "Emerson College – Sondaggio nazionale di dicembre",
+    "url": "https://emersoncollegepolling.com/december-2026-national-poll/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-emerson-h2h",
+  "race": "h2h",
+  "scope": "Nazionale",
+  "pollster": "Emerson College",
+  "fieldStart": "2026-12-06",
+  "fieldEnd": "2026-12-07",
+  "universe": "Elettori",
+  "sample": "1.000",
+  "moe": "±3,1",
+  "addedIn": "2026-12-13",
+  "results": [],
+  "pairs": [
+   {
+    "a": {
+     "slug": "pete-buttigieg",
+     "name": "Pete Buttigieg",
+     "pct": 52
+    },
+    "b": {
+     "slug": "jd-vance",
+     "name": "JD Vance",
+     "pct": 38
+    }
+   },
+   {
+    "a": {
+     "slug": "pete-buttigieg",
+     "name": "Pete Buttigieg",
+     "pct": 49
+    },
+    "b": {
+     "slug": "marco-rubio",
+     "name": "Marco Rubio",
+     "pct": 39
+    }
+   },
+   {
+    "a": {
+     "slug": "jon-ossoff",
+     "name": "Jon Ossoff",
+     "pct": 50
+    },
+    "b": {
+     "slug": "jd-vance",
+     "name": "JD Vance",
+     "pct": 37
+    }
+   },
+   {
+    "a": {
+     "slug": "jon-ossoff",
+     "name": "Jon Ossoff",
+     "pct": 49
+    },
+    "b": {
+     "slug": "marco-rubio",
+     "name": "Marco Rubio",
+     "pct": 38
+    }
+   },
+   {
+    "a": {
+     "slug": "gavin-newsom",
+     "name": "Gavin Newsom",
+     "pct": 50
+    },
+    "b": {
+     "slug": "jd-vance",
+     "name": "JD Vance",
+     "pct": 39
+    }
+   },
+   {
+    "a": {
+     "slug": "gavin-newsom",
+     "name": "Gavin Newsom",
+     "pct": 47
+    },
+    "b": {
+     "slug": "marco-rubio",
+     "name": "Marco Rubio",
+     "pct": 40
+    }
+   },
+   {
+    "a": {
+     "slug": "kamala-harris",
+     "name": "Kamala Harris",
+     "pct": 50
+    },
+    "b": {
+     "slug": "jd-vance",
+     "name": "JD Vance",
+     "pct": 40
+    }
+   },
+   {
+    "a": {
+     "slug": "kamala-harris",
+     "name": "Kamala Harris",
+     "pct": 46
+    },
+    "b": {
+     "slug": "marco-rubio",
+     "name": "Marco Rubio",
+     "pct": 42
+    }
+   },
+   {
+    "a": {
+     "slug": "alexandria-ocasio-cortez",
+     "name": "Alexandria Ocasio-Cortez",
+     "pct": 45
+    },
+    "b": {
+     "slug": "jd-vance",
+     "name": "JD Vance",
+     "pct": 41
+    }
+   },
+   {
+    "a": {
+     "slug": "alexandria-ocasio-cortez",
+     "name": "Alexandria Ocasio-Cortez",
+     "pct": 46
+    },
+    "b": {
+     "slug": "marco-rubio",
+     "name": "Marco Rubio",
+     "pct": 42
+    }
+   },
+   {
+    "a": {
+     "slug": "democratici",
+     "name": "Democratici (voto generico)",
+     "pct": 49
+    },
+    "b": {
+     "slug": "repubblicani",
+     "name": "Repubblicani (voto generico)",
+     "pct": 37
+    }
+   }
+  ],
+  "note": "Cifre delle sfide dirette riprese da Newsweek (sul sito Emerson sono grafici; il testo conferma lo scarto di 4 punti per AOC). Newsweek indica margine ±3. Rilevato prima dell'annuncio di AOC.",
+  "fonti": [
+   {
+    "label": "Emerson College – Sondaggio nazionale di dicembre",
+    "url": "https://emersoncollegepolling.com/december-2026-national-poll/"
+   },
+   {
+    "label": "Newsweek – Brutte notizie per i repubblicani",
+    "url": "https://newsweek.com/republicans-get-bad-2028-news-in-latest-presidential-election-poll-12813122"
+   }
+  ]
  }
 ]
