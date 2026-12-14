@@ -68,6 +68,16 @@ def trunc(s, n=158):
     cut = s[: n - 1].rsplit(" ", 1)[0].rstrip(",;:.–- ")
     return cut + "…"
 
+def fit(prefix, parts, n=158, sep="; ", end="."):
+    """Aggiunge pezzi interi finché la descrizione sta in n caratteri: niente frasi tagliate a metà."""
+    out = prefix
+    for i, x in enumerate(parts):
+        cand = out + (sep if i else "") + x
+        if len(cand + end) > n:
+            break
+        out = cand
+    return out.rstrip(".") + end
+
 def ok_url(u):
     return isinstance(u, str) and u.startswith("https://")
 
@@ -309,7 +319,7 @@ class Site:
 <title>{esc(t)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
-{'' if index else '<meta name="robots" content="noindex,follow">'}
+{'<meta name="robots" content="max-image-preview:large">' if index else '<meta name="robots" content="noindex,follow">'}
 <meta property="og:site_name" content="{NAME}">
 <meta property="og:locale" content="it_IT">
 <meta property="og:type" content="{og_type}">
@@ -409,7 +419,7 @@ class Site:
                 + pager)
         titles = [p.get("title", "").rstrip(".") for p in e.get("punti") or [] if p.get("title")]
         kind = "edizione speciale del" if sp else "edizione del"
-        desc = trunc("Road to 2028, %s %s%s: %s." % (kind, fdate(d), "" if sp and not e.get("period") else " (%s)" % e.get("period", ""), "; ".join(titles[1:] if titles and titles[0] == e.get("headline") else titles)))
+        desc = fit("Road to 2028, %s %s%s: " % (kind, fdate(d), "" if sp and not e.get("period") else " (%s)" % e.get("period", "")), titles[1:] if titles and titles[0] == e.get("headline") else titles)
         og = self.og_image("ed-" + d, e.get("headline", ""), ("Edizione speciale · " if sp else "Edizione del ") + fdate(d))
         ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": trunc(e.get("headline"), 110), "description": desc,
                "datePublished": d + "T20:00:00+01:00", "dateModified": d + "T20:00:00+01:00", "inLanguage": "it-IT",
@@ -479,14 +489,19 @@ class Site:
         lt = c["last_trend"]
         status = ('<p class="prose" style="font-size:19px"><span class="%s" style="font-weight:800">%s %s</span> nell’ultimo termometro: %s</p>' % (
             esc(lt.get("trend")), ARR.get(lt.get("trend"), ""), ARR_LABEL.get(lt.get("trend"), ""), esc(lt.get("note")))) if lt else ""
+        last = max(list(c["dates"]) + list(c["trends"]) or [None]) if (c["dates"] or c["trends"]) else None
+        upd = (' · aggiornato il <time datetime="%s">%s</time>' % (last, fdate(last))) if last else ""
         body = (self.crumb_html(("Candidati", "/candidati/"), (c["name"], cand_url(s)))
-                + '<h1><span class="party %s"></span>%s</h1><p class="meta">%s · corsa alla nomination %s 2028</p>%s' % (c["party"], esc(c["name"]), PARTY[c["party"]], pl, status)
+                + '<h1><span class="party %s"></span>%s</h1><p class="meta">%s · corsa alla nomination %s 2028%s</p>%s' % (c["party"], esc(c["name"]), PARTY[c["party"]], pl, upd, status)
                 + '<section class="s" id="termometro"><h2>Termometro nel tempo</h2>%s</section>' % strip + ptab + vtab
                 + '<section class="s" id="cronologia"><h2>Cronologia</h2><div class="prose">%s</div></section>' % (ents or '<p class="meta">Nessuna scheda dedicata finora: compare nel termometro, nei sondaggi o nei viaggi.</p>'))
-        extra = (" Ultimo termometro: %s." % lt.get("note", "").rstrip(".")) if lt else ""
-        desc = trunc("%s e la corsa alla nomination %s 2028: termometro, sondaggi, viaggi e cronologia settimana per settimana.%s" % (c["name"], pl, extra))
-        last = max(list(c["dates"]) + list(c["trends"]) or [None]) if (c["dates"] or c["trends"]) else None
+        base = "%s e la corsa alla nomination %s 2028: termometro, sondaggi, viaggi e cronologia settimana per settimana." % (c["name"], pl)
+        note = lt.get("note", "").strip().rstrip(".") if lt else ""
+        opts = ([base + " Ultimo termometro: %s." % note, "%s verso il 2028. %s. Termometro, sondaggi, viaggi e cronologia." % (c["name"], note),
+                 "%s verso il 2028. %s." % (c["name"], note)] if note else []) + [base]
+        desc = next((o for o in opts if len(o) <= 158), trunc(base))
         ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "name": c["name"], "url": SITE + cand_url(s), "inLanguage": "it-IT",
+               **({"dateModified": last + "T20:00:00+01:00"} if last else {}),
                "mainEntity": {"@type": "Person", "name": c["name"], "affiliation": {"@type": "Organization", "name": "Partito democratico" if c["party"] == "D" else "Partito repubblicano"}}},
               self.crumbs(("Candidati", "/candidati/"), (c["name"], cand_url(s)))]
         self.write(cand_url(s), "%s verso il 2028" % c["name"], desc, body, "candidati", og=self.og_image("c-" + s, c["name"], "Verso il 2028 · " + PARTY[c["party"]], c["party"]),
