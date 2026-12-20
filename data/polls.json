@@ -696,5 +696,351 @@
     "url": "https://newsweek.com/republicans-get-bad-2028-news-in-latest-presidential-election-poll-12813122"
    }
   ]
+ },
+ {
+  "id": "2026-12-08-wapoipsos-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "Washington Post-Ipsos",
+  "fieldStart": "2026-12-04",
+  "fieldEnd": "2026-12-08",
+  "universe": "Elettori registrati democratici e indipendenti di area democratica",
+  "sample": "965",
+  "moe": "±3,2",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 9
+   },
+   {
+    "slug": "pete-buttigieg",
+    "name": "Pete Buttigieg",
+    "pct": 9
+   },
+   {
+    "slug": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "pct": 8
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "pct": 7
+   },
+   {
+    "slug": "jon-ossoff",
+    "name": "Jon Ossoff",
+    "pct": 7
+   }
+  ],
+  "note": "Domanda su 15 nomi; 40% senza preferenza; cifre degli altri candidati non pubblicate nelle fonti. Il 54% dice che Harris non dovrebbe ricandidarsi (24% sì, 21% non sa). Cifre da copertura giornalistica, non dalla pagina dell'istituto.",
+  "fonti": [
+   {
+    "label": "ABC7 – Più di metà dei democratici: Harris non si ricandidi (16 dic)",
+    "url": "https://abc7news.com/story/poll-more-half-democrats-dont-think-former-vp-kamala-harris-should-run-president/20167097/"
+   },
+   {
+    "label": "News Tribune/NY Daily News – Il 54% dei democratici non vuole Harris (16 dic)",
+    "url": "https://www.newstribune.com/news/2026/dec/16/poll-54-percent-of-democratic-voters-dont-want/"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-echelon-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Echelon Insights",
+  "fieldStart": "2026-12-09",
+  "fieldEnd": "2026-12-09",
+  "dateApprox": true,
+  "dateLabel": "dicembre 2026",
+  "universe": "Elettori repubblicani",
+  "sample": "",
+  "moe": "±3,5",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 34
+   },
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 31
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 12
+   },
+   {
+    "slug": "donald-trump-jr",
+    "name": "Donald Trump Jr.",
+    "pct": 7
+   },
+   {
+    "slug": "ted-cruz",
+    "name": "Ted Cruz",
+    "pct": 4
+   }
+  ],
+  "note": "Rilevazione per Puck avviata il giorno dopo il passo indietro di AOC; date esatte e campione non pubblicati. Hawley, Huckabee Sanders e Kennedy «a una cifra bassa».",
+  "fonti": [
+   {
+    "label": "Puck – Rubio ed El-Sayed salgono, Vance scende (15 dic)",
+    "url": "https://puck.news/washington/2026/12/rubio-and-el-sayed-are-up-vance-is-down-in-new-poll"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-echelon-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "Echelon Insights",
+  "fieldStart": "2026-12-09",
+  "fieldEnd": "2026-12-09",
+  "dateApprox": true,
+  "dateLabel": "dicembre 2026",
+  "universe": "Elettori democratici",
+  "sample": "",
+  "moe": "",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 21
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "pct": 16
+   },
+   {
+    "slug": "abdul-el-sayed",
+    "name": "Abdul El-Sayed",
+    "pct": 7
+   },
+   {
+    "slug": "jb-pritzker",
+    "name": "JB Pritzker",
+    "pct": 3
+   },
+   {
+    "slug": "ro-khanna",
+    "name": "Ro Khanna",
+    "pct": 1
+   }
+  ],
+  "note": "Rilevazione per Puck; cifre di Ossoff, Buttigieg e Kelly non pubblicate («sostanzialmente invariate»). Date e campione non pubblicati.",
+  "fonti": [
+   {
+    "label": "Puck – Rubio ed El-Sayed salgono, Vance scende (15 dic)",
+    "url": "https://puck.news/washington/2026/12/rubio-and-el-sayed-are-up-vance-is-down-in-new-poll"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-24-yale-d",
+  "race": "D",
+  "scope": "Nazionale",
+  "pollster": "Yale Youth Poll",
+  "fieldStart": "2026-11-10",
+  "fieldEnd": "2026-11-24",
+  "universe": "Elettori registrati (sottocampione democratico)",
+  "sample": "3.413 (totale)",
+  "moe": "",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "pete-buttigieg",
+    "name": "Pete Buttigieg",
+    "pct": 16
+   },
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "pct": 14
+   },
+   {
+    "slug": "jon-ossoff",
+    "name": "Jon Ossoff",
+    "pct": 11
+   },
+   {
+    "slug": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "pct": 11
+   },
+   {
+    "slug": "james-talarico",
+    "name": "James Talarico",
+    "pct": 6
+   }
+  ],
+  "note": "Sondaggio autunnale pubblicato a dicembre; rilevato prima del ritiro di AOC. Cifre da copertura giornalistica.",
+  "fonti": [
+   {
+    "label": "Yale Youth Poll – risultati autunno 2026",
+    "url": "https://youthpoll.yale.edu/fall-2026-results"
+   },
+   {
+    "label": "Newsweek – I cinque democratici più «eleggibili» sono uomini bianchi (16 dic)",
+    "url": "https://newsweek.com/democrats-most-electable-2028-candidates-white-men-12830098"
+   },
+   {
+    "label": "Daily Beast – Brusco risveglio per Vance nel nuovo sondaggio (14 dic)",
+    "url": "https://www.thedailybeast.com/jd-vance-gets-a-rude-awakening-in-new-2028-poll"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-24-yale-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Yale Youth Poll",
+  "fieldStart": "2026-11-10",
+  "fieldEnd": "2026-11-24",
+  "universe": "Elettori registrati (sottocampione repubblicano)",
+  "sample": "3.413 (totale)",
+  "moe": "",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 28
+   },
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 26
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 15
+   }
+  ],
+  "note": "Nessun altro nome sopra il 5%. Nel sondaggio di primavera Vance era al 43%, Rubio al 17%.",
+  "fonti": [
+   {
+    "label": "Yale Youth Poll – risultati autunno 2026",
+    "url": "https://youthpoll.yale.edu/fall-2026-results"
+   },
+   {
+    "label": "Daily Beast – Brusco risveglio per Vance nel nuovo sondaggio (14 dic)",
+    "url": "https://www.thedailybeast.com/jd-vance-gets-a-rude-awakening-in-new-2028-poll"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-nbc-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "NBC News Decision Desk",
+  "fieldStart": "2026-11-16",
+  "fieldEnd": "2026-12-07",
+  "universe": "Elettori repubblicani",
+  "sample": "",
+  "moe": "",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 32
+   },
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 32
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 16
+   }
+  ],
+  "note": "Cifre parziali riportate da Newsweek; universo, campione e margine non pubblicati nella fonte.",
+  "fonti": [
+   {
+    "label": "Newsweek – Rubio supera Vance nei sondaggi (15 dic)",
+    "url": "https://newsweek.com/what-marco-rubio-has-said-about-2028-as-he-overtakes-jd-vance-in-polling-12826011"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-marquette-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "Marquette Law School",
+  "fieldStart": "2026-12-02",
+  "fieldEnd": "2026-12-09",
+  "universe": "Adulti",
+  "sample": "1.006",
+  "moe": "±3,3",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 32
+   },
+   {
+    "slug": "disapprova",
+    "name": "Disapprova",
+    "pct": 68
+   }
+  ],
+  "note": "Approvano con convinzione il 12%; a settembre l'approvazione era al 37%.",
+  "fonti": [
+   {
+    "label": "IBTimes UK – Marquette: solo il 12% approva Trump con convinzione (18 dic)",
+    "url": "https://www.ibtimes.co.uk/marquette-poll-finds-only-12-strongly-approve-trump-down-29-early-2025-1839518"
+   },
+   {
+    "label": "Newsweek – Tutti i sondaggi danno Trump ai minimi (16 dic)",
+    "url": "https://newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-apnorc-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "AP-NORC",
+  "fieldStart": "2026-12-04",
+  "fieldEnd": "2026-12-07",
+  "universe": "Adulti",
+  "sample": "1.197",
+  "moe": "",
+  "addedIn": "2026-12-20",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 30
+   },
+   {
+    "slug": "disapprova",
+    "name": "Disapprova",
+    "pct": 69
+   }
+  ],
+  "note": "Minimo storico del secondo mandato per AP-NORC; a ottobre 35/64.",
+  "fonti": [
+   {
+    "label": "Newsweek – Tutti i sondaggi danno Trump ai minimi (16 dic)",
+    "url": "https://newsweek.com/every-pollster-showing-donald-trumps-approval-rating-at-a-record-low-12831639"
+   },
+   {
+    "label": "IBTimes UK – Marquette: solo il 12% approva Trump con convinzione (18 dic)",
+    "url": "https://www.ibtimes.co.uk/marquette-poll-finds-only-12-strongly-approve-trump-down-29-early-2025-1839518"
+   }
+  ]
  }
 ]
