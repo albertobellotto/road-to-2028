@@ -9,6 +9,7 @@ Il sito è fatto di pagine statiche generate da `tools/build.py` a partire dai d
 
 - `data/index.json` – elenco delle edizioni pubblicate.
 - `data/editions/AAAA-MM-GG.json` – un file per edizione (versione pubblica).
+  Il campo `sintesi` (500-600 battute, spazi inclusi) è il testo che appare in home sotto il titolo dell'ultima edizione.
 - `data/polls.json` – archivio dei sondaggi con le cifre.
 - `tools/make_public.py` – trasforma l'edizione privata del briefing nella versione pubblica
   (toglie fonti senza link pubblico, spunti editoriali, elenco newsletter, id interni).

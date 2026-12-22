@@ -115,3 +115,12 @@ if(qres){
   }
 }
 })();
+
+/* Sottomenu "Tutte le edizioni": la freccia lo apre e lo chiude anche su telefono */
+(function(){
+  var w=document.querySelector('.hassub'),b=w&&w.querySelector('.subt');if(!b)return;
+  function set(o){w.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false')}
+  b.addEventListener('click',function(){set(!w.classList.contains('open'))});
+  document.addEventListener('click',function(e){if(!w.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+})();

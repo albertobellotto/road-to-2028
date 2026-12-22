@@ -302,7 +302,11 @@ class Site:
     def nav(self, key):
         items = [("ultima", ed_url(self.latest["date"]) if self.latest else "/edizioni/", "Ultima edizione"), ("candidati", "/candidati/", "Candidati"),
                  ("termometro", "/termometro/", "Termometro"), ("sondaggi", "/sondaggi/", "Sondaggi"), ("viaggi", "/viaggi/", "Viaggi"), ("temi", "/temi/", "Temi")]
-        return "".join('<a href="%s"%s>%s</a>' % (u, ' aria-current="page"' if k == key else "", l) for k, u, l in items)
+        link = lambda k, u, l: '<a href="%s"%s>%s</a>' % (u, ' aria-current="page"' if k == key else "", l)
+        # "Ultima edizione" ha una sottovoce che porta all'archivio (si apre al passaggio del mouse o con la freccia)
+        first = ('<div class="hassub">%s<button type="button" class="subt" aria-expanded="false" aria-controls="sub-ed" aria-label="Apri il sottomenu delle edizioni"></button>'
+                 '<div class="sub" id="sub-ed">%s</div></div>' % (link(*items[0]), link("edizioni", "/edizioni/", "Tutte le edizioni")))
+        return first + "".join(link(*i) for i in items[1:])
 
     def write(self, path, title, desc, body, key="", og=None, jsonld=None, head_extra="", og_type="website", index=True, lastmod=None, full_title=False):
         url = SITE + path
@@ -627,10 +631,10 @@ class Site:
         heads = "".join('<li><a href="%s#punto-%d"><span>%s</span></a></li>' % (ed_url(d), i + 1, esc((p.get("title") or trunc(p.get("text"), 80)).rstrip(".")))
                         for i, p in enumerate(e.get("punti") or []))
         sp, w = is_sp(e), (self.latest_week or e)
-        hero_l = ('<div><p class="kick">%s · %s</p><h1><a href="%s">%s</a></h1><p class="meta">%s</p><ol class="heads">%s</ol><a class="more" href="%s">Leggi l’edizione completa →</a> &nbsp;·&nbsp; <a class="more" href="/edizioni/">Archivio</a></div>'
+        hero_l = ('<div><p class="kick">%s · %s</p><h1><a href="%s">%s</a></h1><p class="meta">%s</p>%s<ol class="heads">%s</ol><a class="more" href="%s">Leggi l’edizione completa →</a> &nbsp;·&nbsp; <a class="more" href="/edizioni/">Archivio</a></div>'
                   % ("Edizione speciale" if sp else "Ultima edizione", fdate(d), ed_url(d), esc(e.get("headline")),
                      ('Fuori dal ciclo settimanale · <a href="%s">ultima edizione settimanale (%s)</a>' % (ed_url(w["date"]), fdate(w["date"]))) if sp and w is not e else "Settimana " + esc(e.get("period")),
-                     heads, ed_url(d)))
+                     '<p class="sintesi">%s</p>' % esc(e["sintesi"]) if e.get("sintesi") else "", heads, ed_url(d)))
         t = w.get("termometro") or {}
         def mcol(p):
             return '<div class="%s"><h3>%s</h3><ul>%s</ul></div>' % (p, PARTY[p], "".join('<li><a href="%s"><b class="%s" aria-label="%s">%s</b>%s</a></li>' % (

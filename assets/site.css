@@ -173,3 +173,14 @@ ol.heads a:hover span{text-decoration:underline}
 .ccards a b{margin-left:auto;font-size:15px}
 @media(max-width:900px){.hero,.split{grid-template-columns:minmax(0,1fr)}.pband{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.brand img{width:64px;height:64px}.brand .bt{font-size:20px}.brand .bt strong{font-size:34px}.board,.grid2{grid-template-columns:minmax(0,1fr)}.col.D{border-right:0;border-bottom:2px solid var(--ink)}header.site{position:static}table{font-size:13px}.tile{font-size:10px}.tile small{display:none}ol.heads a{font-size:18px}.agenda li,.tlist li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* ---------- SOTTOMENU EDIZIONI e SINTESI IN HOME ---------- */
+.hassub{position:relative;display:inline-flex}
+nav.main .hassub>a{padding-right:6px}
+.subt{border:0;background:none;color:var(--ink);width:32px;min-height:44px;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:6px}
+.subt::before{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.sub{display:none;position:absolute;left:0;top:100%;z-index:6;background:var(--bg);border:2px solid var(--ink);border-radius:6px;padding:4px}
+.sub a{white-space:nowrap}
+.hassub.open .sub,.hassub:has(:focus-visible) .sub{display:block}
+@media(hover:hover){.hassub:hover .sub{display:block}}
+.sintesi{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.5;max-width:70ch;margin:14px 0 0}
