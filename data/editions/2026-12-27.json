@@ -1,0 +1,823 @@
+{
+ "date": "2026-12-27",
+ "period": "21-27 dicembre 2026",
+ "headline": "Vance accerchiato, Rubio tentato dai donatori",
+ "sintesi": "Settimana di vigilia, ma la successione repubblicana si complica. Ad AmericaFest JD Vance ha vinto il sondaggio informale col 44%, la metà dell'anno scorso, mentre Nick Fuentes lanciava John McEntee e Trump telefonava al suo ex assistente. Secondo il New York Times i donatori spingono Marco Rubio a correre anche contro Vance, i cui alleati denunciano l'ostilità dei media di Murdoch. Tra i democratici è partita la caccia agli staff: Beshear, Booker, Kelly e Khanna, che a gennaio terrà il primo comizio, mentre Buttigieg ha corteggiato in silenzio la South Carolina.",
+ "punti": [
+  {
+   "title": "I donatori tirano Rubio verso il 2028",
+   "text": "Secondo il New York Times finanziatori e raccoglitori di fondi premono perché il segretario di Stato si candidi, incoraggiati dalla batosta delle elezioni di metà mandato e dalle difficoltà di Vance a unire il partito. Rubio ha detto che non correrà se lo farà Vance; Politico registra a Miami grandi attese, legate però a Cuba e Venezuela.",
+   "fonti": [
+    {
+     "label": "New York Times – I donatori spingono Rubio (23 dic)",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html"
+    },
+    {
+     "label": "Political Wire – Rubio's donors see 2028 opening (24 dic)",
+     "url": "https://politicalwire.com/2026/12/24/marco-rubios-donors-see-2028-opening/"
+    }
+   ]
+  },
+  {
+   "title": "AmericaFest, Vance vince ma dimezza",
+   "text": "Nel sondaggio informale di Turning Point il vicepresidente si ferma al 44% (84% un anno fa), Rubio sale al 30%. Fuentes ha lanciato John McEntee, che il giorno dopo ha ricevuto una telefonata «amichevole» di Trump, secondo Axios.",
+   "fonti": [
+    {
+     "label": "New York Post – Il sondaggio di AmericaFest (21 dic)",
+     "url": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/"
+    },
+    {
+     "label": "IBTimes UK – Vance dal 84% al 44% (21 dic)",
+     "url": "https://www.ibtimes.co.uk/jd-vance-leads-2028-republican-straw-poll-1840072"
+    },
+    {
+     "label": "Axios – Trump chiama McEntee (21 dic)",
+     "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
+    },
+    {
+     "label": "Newsweek – Fuentes sostiene McEntee (22 dic)",
+     "url": "https://newsweek.com/nick-fuentes-john-mcentee-2028-12851120"
+    }
+   ]
+  },
+  {
+   "title": "Gli alleati di Vance accusano Murdoch",
+   "text": "Secondo Axios il cerchio di Vance ritiene che Fox News, Wall Street Journal e New York Post stiano lavorando per azzopparlo e favorire Rubio; i media del gruppo negano.",
+   "fonti": [
+    {
+     "label": "Axios – Vance allies allege Murdoch sabotage (20 dic)",
+     "url": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028"
+    },
+    {
+     "label": "WSJ – Gerard Baker su Vance (dic)",
+     "url": "https://www.wsj.com/opinion/jd-vance-right-message-wrong-man-ebb661ab"
+    }
+   ]
+  },
+  {
+   "title": "I democratici entrano nella fase degli staff",
+   "text": "Beshear, Booker, Kelly, Khanna e Wes Moore assumono o selezionano squadre, secondo Politico. Khanna, con Ron Klain e Jeff Weaver al lavoro, terrà il 12 gennaio a Bucks County il comizio del lancio.",
+   "fonti": [
+    {
+     "label": "Politico – La corsa democratica agli staff (21 dic)",
+     "url": "https://www.politico.com/news/2026/12/21/democrats-2028-staff-hiring-strategy-01221743"
+    },
+    {
+     "label": "NewsOne – I democratici assumono per il 2028 (21 dic)",
+     "url": "https://newsone.com/6878071/democrats-2028-presidential-race/"
+    },
+    {
+     "label": "Philadelphia Inquirer – Il comizio di Khanna a Bucks County (14 dic)",
+     "url": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html"
+    }
+   ]
+  },
+  {
+   "title": "Buttigieg, il Sud e l'incognita New Mexico",
+   "text": "Politico rivela una visita non pubblicizzata di Buttigieg in South Carolina, con un colloquio riservato con Jim Clyburn. Il New Mexico, quarto Stato del calendario dem, resta terreno vergine per quasi tutti.",
+   "fonti": [
+    {
+     "label": "Politico Playbook PM – La visita riservata di Buttigieg in South Carolina (22 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/22/buttigiegs-quiet-south-carolina-visit-01224481"
+    },
+    {
+     "label": "Political Wire – Buttigieg's quiet South Carolina visit (22 dic)",
+     "url": "https://politicalwire.com/2026/12/22/buttigiegs-quiet-south-carolina-visit/"
+    },
+    {
+     "label": "Politico Playbook PM – Il vuoto del New Mexico (24 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/24/2028s-new-mexico-sized-vacuum-01227681"
+    }
+   ]
+  }
+ ],
+ "candidati": [
+  {
+   "party": "D",
+   "title": "Pete Buttigieg",
+   "slugs": [
+    "pete-buttigieg"
+   ],
+   "names": [
+    "Pete Buttigieg"
+   ],
+   "cosa": "Il venerdì dopo le elezioni di metà mandato è andato a Columbia (South Carolina) per inaugurare un centro all'Università della South Carolina e si è visto in privato con Jim Clyburn, senza avvisare la stampa (Politico, 22 dicembre). Nel 2026 ha visitato 38 Stati e sostenuto 102 candidati. Dice di essere «più propenso che no» a candidarsi; a fine gennaio parte il tour del libro «Next», che a febbraio toccherà Albuquerque, unico Stato del primo voto in calendario oltre al suo Michigan. Politico racconta anche il peso della famiglia nella decisione.",
+   "perche": "È il tentativo più metodico di chiudere la sua debolezza storica con l'elettorato nero, decisivo in South Carolina, primo Stato del calendario democratico.",
+   "fonti": [
+    {
+     "label": "Politico Playbook PM – La visita riservata di Buttigieg in South Carolina (22 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/22/buttigiegs-quiet-south-carolina-visit-01224481"
+    },
+    {
+     "label": "Political Wire – Buttigieg's quiet South Carolina visit (22 dic)",
+     "url": "https://politicalwire.com/2026/12/22/buttigiegs-quiet-south-carolina-visit/"
+    },
+    {
+     "label": "Politico Playbook PM – Il vuoto del New Mexico (24 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/24/2028s-new-mexico-sized-vacuum-01227681"
+    },
+    {
+     "label": "Politico – Le famiglie che decidono il 2028 (25 dic)",
+     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Ro Khanna",
+   "slugs": [
+    "ro-khanna"
+   ],
+   "names": [
+    "Ro Khanna"
+   ],
+   "cosa": "Prepara il lancio: comizio «Rally for America's Next New Deal» il 12 gennaio nella natia Bucks County (Pennsylvania) e due giorni dopo nel suo distretto della Bay Area, con salario minimo a 25 dollari, Medicare for All e più tasse sui miliardari. Secondo Politico la squadra comprende Ron Klain, atteso come presidente, e Jeff Weaver. New York Magazine lo ha ritratto come il candidato «assetato».",
+   "perche": "Sarà con ogni probabilità il primo nome di peso a scendere in campo e occupa la corsia della sinistra lasciata libera da Ocasio-Cortez.",
+   "fonti": [
+    {
+     "label": "Philadelphia Inquirer – Il comizio di Khanna a Bucks County (14 dic)",
+     "url": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html"
+    },
+    {
+     "label": "CBS News – Khanna «propenso» a candidarsi (dic)",
+     "url": "https://www.cbsnews.com/video/rep-ro-khanna-says-hes-leaning-towards-presidential-bid/"
+    },
+    {
+     "label": "Politico – La corsa democratica agli staff (21 dic)",
+     "url": "https://www.politico.com/news/2026/12/21/democrats-2028-staff-hiring-strategy-01221743"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Andy Beshear, Cory Booker, Mark Kelly e Wes Moore",
+   "slugs": [
+    "andy-beshear",
+    "cory-booker",
+    "mark-kelly",
+    "wes-moore"
+   ],
+   "names": [
+    "Andy Beshear",
+    "Cory Booker",
+    "Mark Kelly",
+    "Wes Moore"
+   ],
+   "cosa": "Secondo Politico stanno tutti selezionando o assumendo personale: Beshear porta a Louisville collaboratori della comunicazione e della raccolta fondi provenienti dalla Democratic Governors Association; Booker e Kelly hanno ingaggiato responsabili di campagna esperti. Kelly dice di non aver ancora deciso e, secondo Politico, nella scelta pesa Gabby Giffords.",
+   "perche": "La corsa ai professionisti migliori è la prima vera selezione del campo: chi non trova staff ora parte in ritardo.",
+   "fonti": [
+    {
+     "label": "Politico – La corsa democratica agli staff (21 dic)",
+     "url": "https://www.politico.com/news/2026/12/21/democrats-2028-staff-hiring-strategy-01221743"
+    },
+    {
+     "label": "NewsOne – I democratici assumono per il 2028 (21 dic)",
+     "url": "https://newsone.com/6878071/democrats-2028-presidential-race/"
+    },
+    {
+     "label": "Axios – Beshear assume per il 2028 (13 dic)",
+     "url": "https://axios.com/2026/12/13/beshear-hiring-staff-2028-campaign"
+    },
+    {
+     "label": "Politico – Le famiglie che decidono il 2028 (25 dic)",
+     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Gavin Newsom",
+   "slugs": [
+    "gavin-newsom"
+   ],
+   "names": [
+    "Gavin Newsom"
+   ],
+   "cosa": "Nell'intervista di fine mandato a Politico ha detto che guidare la California è la migliore palestra per la presidenza, ma di non aver deciso; secondo il Washington Times la scelta potrebbe slittare da gennaio a marzo. Lascia l'incarico il 4 gennaio.",
+   "perche": "Senza incarico pubblico dal 4 gennaio, Newsom perde il palcoscenico di Sacramento e deve decidere come restare al centro della scena.",
+   "fonti": [
+    {
+     "label": "Washington Times – Newsom: la California come palestra (23 dic)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/23/gov-gavin-newsom-says-presidential-bona-fides-running-california/"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Kamala Harris",
+   "slugs": [
+    "kamala-harris"
+   ],
+   "names": [
+    "Kamala Harris"
+   ],
+   "cosa": "Nel nuovo sondaggio Politico/PF Global il 38% di chi l'ha votata nel 2024 vuole che si ricandidi, la quota più alta del campo; tra i democratici che privilegiano la vittoria, però, scende al 31%, due punti dietro Newsom. Axios descrive un partito «tiepido» verso tutto il campo e cita il sondaggio Washington Post-Ipsos secondo cui la maggioranza dei dem non la vuole di nuovo candidata.",
+   "perche": "È in testa per notorietà, ma il dilemma valori-vittoria la espone più di altri.",
+   "fonti": [
+    {
+     "label": "Axios – Dems' «swipe left» primary (20 dic)",
+     "url": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028"
+    },
+    {
+     "label": "Washington Post – La maggioranza dei dem non vuole Harris (15 dic)",
+     "url": "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Ruben Gallego, Raphael Warnock e JB Pritzker",
+   "slugs": [
+    "ruben-gallego",
+    "raphael-warnock",
+    "jb-pritzker"
+   ],
+   "names": [
+    "Ruben Gallego",
+    "Raphael Warnock",
+    "JB Pritzker"
+   ],
+   "cosa": "Gallego ha detto a Politico di aver parlato con Joe Biden di come conciliare il ruolo di padre con una campagna presidenziale. Warnock, secondo il Washington Post, sostiene che il partito ha bisogno di un candidato del Sud e si dice disponibile a esserlo. Pritzker, secondo Semafor, ha passato una giornata in New Hampshire incontrando i leader delle nuove maggioranze democratiche del parlamento statale.",
+   "perche": "Sono le figure del secondo cerchio che si muovono senza annunci: famiglia, Sud e New Hampshire sono i tre terreni da sondare.",
+   "fonti": [
+    {
+     "label": "Politico – Le famiglie che decidono il 2028 (25 dic)",
+     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
+    }
+   ]
+  },
+  {
+   "party": "D",
+   "title": "Gretchen Whitmer, Mikie Sherrill e il campo che non c'è",
+   "slugs": [
+    "gretchen-whitmer",
+    "mikie-sherrill",
+    "jon-ossoff"
+   ],
+   "names": [
+    "Gretchen Whitmer",
+    "Mikie Sherrill",
+    "Jon Ossoff"
+   ],
+   "cosa": "Whitmer, che aveva escluso la candidatura, ha detto a MS NOW «mai dire mai» ma che è «difficile immaginare» uno scenario in cui cambi idea. Secondo Axios molti dem «scorrono a sinistra» il campo come su un'app di incontri e sognano chi non corre: Ossoff, primo nel sondaggio informale tra 80 addetti ai lavori di Adam Carlson, nonostante i suoi no.",
+   "perche": "La domanda di candidati assenti misura l'insoddisfazione verso il campo reale e la preoccupazione per una corsa tutta maschile.",
+   "fonti": [
+    {
+     "label": "Axios – Dems' «swipe left» primary (20 dic)",
+     "url": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "JD Vance",
+   "slugs": [
+    "jd-vance"
+   ],
+   "names": [
+    "JD Vance"
+   ],
+   "cosa": "Ad AmericaFest a Phoenix ha parlato tra contestazioni e cori «Never Vance» organizzati dai seguaci di Fuentes, ha difeso la svolta sulla sanità universale e ha poi incontrato a porte chiuse giovani attivisti (Politico). Ha vinto il sondaggio informale col 44%, contro l'84% del 2025. Secondo Axios i suoi alleati accusano i media di Murdoch di una campagna contro di lui. Politico segnala che conservatori contrari agli interventi militari temono per lui le ricadute di un'azione contro Cuba. La sua direttrice della comunicazione Taylor Van Kirk lascia a fine anno (Axios via Semafor); a Politico ha detto che «certo c'è una possibilità» di non correre, pensando ai quattro figli.",
+   "perche": "Resta il favorito formale, ma è attaccato su due fronti: l'establishment mediatico e la destra radicale giovanile.",
+   "fonti": [
+    {
+     "label": "Axios – Vance allies allege Murdoch sabotage (20 dic)",
+     "url": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028"
+    },
+    {
+     "label": "New York Post – Il sondaggio di AmericaFest (21 dic)",
+     "url": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/"
+    },
+    {
+     "label": "PBS NewsHour – Il discorso di Vance ad AmericaFest (dic)",
+     "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest"
+    },
+    {
+     "label": "TheWrap – Vance fischiato ad AmericaFest (dic)",
+     "url": "https://www.thewrap.com/media-platforms/politics/jd-vance-booed-heckled-turning-point-americafest/"
+    },
+    {
+     "label": "Politico – Le famiglie che decidono il 2028 (25 dic)",
+     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "Marco Rubio",
+   "slugs": [
+    "marco-rubio"
+   ],
+   "names": [
+    "Marco Rubio"
+   ],
+   "cosa": "Il New York Times racconta la pressione di donatori e raccoglitori di fondi perché corra; finora la spinta è «disorganizzata». Su Cuba, secondo Semafor e il Wall Street Journal, frena sull'uso della forza e preferisce lasciar agire la pressione economica. Politico da Miami: la città sogna un 2027 con Cuba e Venezuela libere e Rubio candidato, ma molti si aspettano che prima ottenga risultati sull'isola. Nancy Mace ha detto che batterebbe Vance «con facilità».",
+   "perche": "Rubio diventa il candidato di riserva di chi teme Vance, e la sua corsa dipende sempre più dall'esito della crisi cubana.",
+   "fonti": [
+    {
+     "label": "New York Times – I donatori spingono Rubio (23 dic)",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html"
+    },
+    {
+     "label": "Political Wire – Rubio's donors see 2028 opening (24 dic)",
+     "url": "https://politicalwire.com/2026/12/24/marco-rubios-donors-see-2028-opening/"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "John McEntee",
+   "slugs": [
+    "john-mcentee"
+   ],
+   "names": [
+    "John McEntee"
+   ],
+   "cosa": "Il 19 dicembre a Mesa (Arizona) Nick Fuentes ne ha sostenuto la candidatura; James Fishback e James Bacon, consigliere al Tesoro, lo hanno incoraggiato a correre. Ha preso il 7% nel sondaggio di AmericaFest e domenica 20 Trump gli ha telefonato dopo il discorso, secondo Axios. Lui: «Non c'è ancora una campagna, ma accogliamo tutti».",
+   "perche": "La destra radicale ha trovato il suo «cavallo oscuro», e la telefonata di Trump gli dà una legittimazione che preoccupa il cerchio di Vance.",
+   "fonti": [
+    {
+     "label": "Axios – Trump chiama McEntee (21 dic)",
+     "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
+    },
+    {
+     "label": "Newsweek – Fuentes sostiene McEntee (22 dic)",
+     "url": "https://newsweek.com/nick-fuentes-john-mcentee-2028-12851120"
+    },
+    {
+     "label": "Daily Beast – Trump alimenta il caso McEntee (21 dic)",
+     "url": "https://www.thedailybeast.com/donald-trump-fuels-2028-buzz-about-jd-vances-new-maga-rival"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "Josh Hawley",
+   "slugs": [
+    "josh-hawley"
+   ],
+   "names": [
+    "Josh Hawley"
+   ],
+   "cosa": "A Semafor ha detto di essere ancora all'inizio delle riflessioni e di non guardare a Vance o Rubio: «Prima devo seguire il mio percorso». Non è ancora andato negli Stati del primo voto. Secondo Politico la moglie Erin non è entusiasta.",
+   "perche": "È il principale aspirante della corsia populista tra i senatori; il peso della famiglia può frenarlo.",
+   "fonti": [
+    {
+     "label": "Semafor – Hawley non ha fretta (22 dic)",
+     "url": "https://www.semafor.com/article/12/22/2026/hawley-not-rushing-2028-decision"
+    },
+    {
+     "label": "Political Wire – Hawley not rushing 2028 decision (22 dic)",
+     "url": "https://politicalwire.com/2026/12/22/josh-hawley-not-rushing-2028-decision/"
+    },
+    {
+     "label": "Politico – Le famiglie che decidono il 2028 (25 dic)",
+     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "Ted Cruz e Rand Paul",
+   "slugs": [
+    "ted-cruz",
+    "rand-paul"
+   ],
+   "names": [
+    "Ted Cruz",
+    "Rand Paul"
+   ],
+   "cosa": "Semafor racconta il Cruz da presidente della commissione Commercio, con un curriculum legislativo che nel 2016 non aveva; nessun annuncio, ma i repubblicani si aspettano che corra, e ha detto che Vance non è l'«erede designato». Rand Paul ha detto al New York Post di vedere spazio per un «conservatore fiscale» contrario alle «guerre infinite».",
+   "perche": "Dopo la sconfitta di novembre si è aperto un affollamento di senatori che sfida la successione automatica.",
+   "fonti": [
+    {
+     "label": "Semafor – Hawley non ha fretta (22 dic)",
+     "url": "https://www.semafor.com/article/12/22/2026/hawley-not-rushing-2028-decision"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "Ron DeSantis",
+   "slugs": [
+    "ron-desantis"
+   ],
+   "names": [
+    "Ron DeSantis"
+   ],
+   "cosa": "Ha liquidato come «bull----» la notizia del sito The Floridian secondo cui avrebbe detto ai donatori di non voler correre; il portavoce l'ha definita «completamente falsa». A Politico ha detto che i repubblicani possono vincere nel 2028 agitando lo spettro di un trionfo democratico che abolirebbe filibuster e collegio elettorale. Lascia l'incarico a inizio gennaio.",
+   "perche": "Il 9% ad AmericaFest e il terzo posto nei sondaggi lo tengono in gioco, ma senza incarico dovrà costruirsi una piattaforma.",
+   "fonti": [
+    {
+     "label": "Washington Times – DeSantis smentisce il ritiro (24 dic)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/ron-desantis-calls-bull-claim-hes-given-2028-white-house-bid/"
+    },
+    {
+     "label": "Washington Examiner – Lo staff di DeSantis smentisce (dic)",
+     "url": "https://washingtonexaminer.com/news/campaigns/presidential/4841358/ron-desantis-aide-rips-report-not-running-2028"
+    },
+    {
+     "label": "Just the News – DeSantis: «Bullsh---» (dic)",
+     "url": "https://justthenews.com/politics-policy/elections/desantis-dismisses-reports-he-has-ruled-out-2028-presidential-bid-bullsh"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "Sarah Huckabee Sanders",
+   "slugs": [
+    "sarah-huckabee-sanders"
+   ],
+   "names": [
+    "Sarah Huckabee Sanders"
+   ],
+   "cosa": "Secondo Axios alza il profilo nazionale con il tour del libro «Unapologetic» e la vicepresidenza della Republican Governors Association; i suoi dicono che non muoverà passi prima della fine della sessione legislativa dell'Arkansas, a fine aprile. Al Wall Street Journal ha proposto tagli fiscali e conservatorismo tradizionale, in contrasto con il populismo economico di Vance.",
+   "perche": "È tra le poche donne citate nel campo repubblicano e si propone come alternativa programmatica a Vance.",
+   "fonti": [
+    {
+     "label": "Axios – Sanders stirs 2028 buzz (20 dic)",
+     "url": "https://www.axios.com/2026/12/20/sarah-huckabee-sanders-2028-buzz"
+    },
+    {
+     "label": "Politico – Le famiglie che decidono il 2028 (25 dic)",
+     "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079"
+    }
+   ]
+  },
+  {
+   "party": "R",
+   "title": "Donald Trump e Donald Trump Jr.",
+   "slugs": [
+    "donald-trump",
+    "donald-trump-jr"
+   ],
+   "names": [
+    "Donald Trump",
+    "Donald Trump Jr."
+   ],
+   "cosa": "Trump non ha indicato un erede e la telefonata a McEntee ha alimentato le speculazioni. Trump Jr. ad AmericaFest ha difeso Vance dalle critiche sulla sanità universale. Nel sondaggio Politico, tra gli elettori MAGA che privilegiano la vittoria, il 40% vorrebbe vedere candidato Trump Jr., secondo solo a Vance (47%).",
+   "perche": "La famiglia Trump resta l'arbitro della successione, e un pezzo della base guarda ancora alla dinastia.",
+   "fonti": [
+    {
+     "label": "Axios – Trump chiama McEntee (21 dic)",
+     "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz"
+    },
+    {
+     "label": "Daily Beast – Trump alimenta il caso McEntee (21 dic)",
+     "url": "https://www.thedailybeast.com/donald-trump-fuels-2028-buzz-about-jd-vances-new-maga-rival"
+    }
+   ]
+  }
+ ],
+ "viaggi": [
+  {
+   "slug": "pete-buttigieg",
+   "name": "Pete Buttigieg",
+   "party": "D",
+   "dateStart": "2026-11-06",
+   "dateEnd": "",
+   "dateLabel": "",
+   "stato": "fatto",
+   "luogo": "Columbia",
+   "usState": "SC",
+   "paese": "Stati Uniti",
+   "tipo": "Stato chiave",
+   "nota": "Visita non pubblicizzata, rivelata ora: inaugurazione all'Università della South Carolina e colloquio privato con Jim Clyburn.",
+   "fonti": [
+    {
+     "label": "Politico Playbook PM – La visita riservata di Buttigieg in South Carolina (22 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/22/buttigiegs-quiet-south-carolina-visit-01224481"
+    },
+    {
+     "label": "Political Wire – Buttigieg's quiet South Carolina visit (22 dic)",
+     "url": "https://politicalwire.com/2026/12/22/buttigiegs-quiet-south-carolina-visit/"
+    }
+   ]
+  },
+  {
+   "slug": "ro-khanna",
+   "name": "Ro Khanna",
+   "party": "D",
+   "dateStart": "2027-01-12",
+   "dateEnd": "",
+   "dateLabel": "",
+   "stato": "annunciato",
+   "luogo": "Bucks County",
+   "usState": "PA",
+   "paese": "Stati Uniti",
+   "tipo": "Stato chiave",
+   "nota": "«Rally for America's Next New Deal», atteso lancio della candidatura nella contea natale.",
+   "fonti": [
+    {
+     "label": "Philadelphia Inquirer – Il comizio di Khanna a Bucks County (14 dic)",
+     "url": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html"
+    }
+   ]
+  },
+  {
+   "slug": "ro-khanna",
+   "name": "Ro Khanna",
+   "party": "D",
+   "dateStart": "2027-01-14",
+   "dateEnd": "",
+   "dateLabel": "",
+   "stato": "annunciato",
+   "luogo": "Bay Area",
+   "usState": "CA",
+   "paese": "Stati Uniti",
+   "tipo": "Evento di movimento",
+   "nota": "Secondo comizio, nel suo distretto, due giorni dopo Bucks County.",
+   "fonti": [
+    {
+     "label": "Philadelphia Inquirer – Il comizio di Khanna a Bucks County (14 dic)",
+     "url": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html"
+    }
+   ]
+  },
+  {
+   "slug": "pete-buttigieg",
+   "name": "Pete Buttigieg",
+   "party": "D",
+   "dateStart": "2027-01-25",
+   "dateEnd": "",
+   "dateLabel": "fine gennaio",
+   "stato": "annunciato",
+   "luogo": "",
+   "usState": "",
+   "paese": "Stati Uniti",
+   "tipo": "Libro e media",
+   "nota": "Parte il tour nazionale del libro «Next».",
+   "fonti": [
+    {
+     "label": "Politico Playbook PM – La visita riservata di Buttigieg in South Carolina (22 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/22/buttigiegs-quiet-south-carolina-visit-01224481"
+    }
+   ]
+  },
+  {
+   "slug": "pete-buttigieg",
+   "name": "Pete Buttigieg",
+   "party": "D",
+   "dateStart": "2027-02-15",
+   "dateEnd": "",
+   "dateLabel": "febbraio 2027",
+   "stato": "annunciato",
+   "luogo": "Albuquerque",
+   "usState": "NM",
+   "paese": "Stati Uniti",
+   "tipo": "Libro e media",
+   "nota": "Chiusura del tour del libro nel nuovo quarto Stato del calendario democratico.",
+   "fonti": [
+    {
+     "label": "Politico Playbook PM – Il vuoto del New Mexico (24 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/24/2028s-new-mexico-sized-vacuum-01227681"
+    },
+    {
+     "label": "Political Wire – New Mexico becomes 2028's wild card (24 dic)",
+     "url": "https://politicalwire.com/2026/12/24/new-mexico-becomes-2028s-wild-card/"
+    }
+   ]
+  }
+ ],
+ "termometro": {
+  "D": [
+   {
+    "slug": "ro-khanna",
+    "name": "Ro Khanna",
+    "trend": "up",
+    "note": "Squadra con Klain e Weaver e comizio di lancio fissato per il 12 gennaio."
+   },
+   {
+    "slug": "pete-buttigieg",
+    "name": "Pete Buttigieg",
+    "trend": "up",
+    "note": "Lavoro paziente con l'elettorato nero in South Carolina e tour del libro in agenda."
+   },
+   {
+    "slug": "andy-beshear",
+    "name": "Andy Beshear",
+    "trend": "up",
+    "note": "Tra i primi a portare staff della DGA a Louisville."
+   },
+   {
+    "slug": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "trend": "eq",
+    "note": "Ancora indeciso, la scelta può slittare a marzo."
+   },
+   {
+    "slug": "mark-kelly",
+    "name": "Mark Kelly",
+    "trend": "eq",
+    "note": "Assume un responsabile di campagna ma dice di non aver deciso."
+   },
+   {
+    "slug": "kamala-harris",
+    "name": "Kamala Harris",
+    "trend": "down",
+    "note": "Prima tra i suoi elettori, ma dietro Newsom tra chi vuole vincere."
+   }
+  ],
+  "R": [
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "trend": "up",
+    "note": "Donatori in pressione e 30% ad AmericaFest, dal 5% di un anno fa."
+   },
+   {
+    "slug": "john-mcentee",
+    "name": "John McEntee",
+    "trend": "up",
+    "note": "Sostegno di Fuentes e telefonata di Trump."
+   },
+   {
+    "slug": "sarah-huckabee-sanders",
+    "name": "Sarah Huckabee Sanders",
+    "trend": "up",
+    "note": "Profilo nazionale in crescita e piattaforma alternativa a Vance."
+   },
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "trend": "down",
+    "note": "Contestato ad AmericaFest, consenso dimezzato e accuse ai media di Murdoch."
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "trend": "eq",
+    "note": "Smentisce il ritiro, ma lascia l'incarico senza piano dichiarato."
+   },
+   {
+    "slug": "josh-hawley",
+    "name": "Josh Hawley",
+    "trend": "eq",
+    "note": "Riflette senza fretta, con la moglie poco convinta."
+   }
+  ]
+ },
+ "regole": {
+  "items": [
+   {
+    "title": "Il New Mexico, quarto Stato senza padroni",
+    "cosa": "Politico descrive il New Mexico, nuovo ingresso tra gli Stati che votano per primi nel calendario democratico dopo South Carolina, New Hampshire e Michigan, come un terreno dove quasi nessun aspirante ha una rete. Il partito statale ha preparato un promemoria per i candidati e la governatrice entrante Deb Haaland farà da «facilitatrice», senza dire se darà un endorsement.",
+    "perche": "La sanità, a partire da Medicare for All, sarà il tema centrale: lo Stato può diventare il banco di prova dell'autenticità e della capacità di parlare a elettori rurali e nativi.",
+    "fonti": [
+     {
+      "label": "Politico Playbook PM – Il vuoto del New Mexico (24 dic)",
+      "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/24/2028s-new-mexico-sized-vacuum-01227681"
+     },
+     {
+      "label": "Political Wire – New Mexico becomes 2028's wild card (24 dic)",
+      "url": "https://politicalwire.com/2026/12/24/new-mexico-becomes-2028s-wild-card/"
+     },
+     {
+      "label": "Ballotpedia – Le modifiche al calendario democratico 2028",
+      "url": "https://ballotpedia.org/Changes_to_the_2028_Democratic_presidential_primary_calendar"
+     }
+    ]
+   }
+  ]
+ },
+ "soldi": {
+  "items": [
+   {
+    "title": "La rete dei donatori pro Rubio",
+    "cosa": "Secondo il New York Times donatori e raccoglitori di fondi repubblicani sono pronti a finanziare una candidatura di Rubio e si sentono incoraggiati dalle difficoltà di Vance; la spinta è però ancora disordinata.",
+    "perche": "Per la prima volta una parte del denaro repubblicano si organizza apertamente contro l'erede designato.",
+    "fonti": [
+     {
+      "label": "New York Times – I donatori spingono Rubio (23 dic)",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html"
+     },
+     {
+      "label": "Political Wire – Rubio's donors see 2028 opening (24 dic)",
+      "url": "https://politicalwire.com/2026/12/24/marco-rubios-donors-see-2028-opening/"
+     }
+    ]
+   },
+   {
+    "title": "Raccolta fondi: gli staff arrivano dalla DGA",
+    "cosa": "Beshear ha portato in Kentucky collaboratori della raccolta fondi della Democratic Governors Association, secondo Politico; Booker e Kelly hanno ingaggiato responsabili di campagna esperti.",
+    "perche": "Chi si assicura ora chi conosce le reti dei grandi donatori parte avvantaggiato nella primaria invisibile.",
+    "fonti": [
+     {
+      "label": "Politico – La corsa democratica agli staff (21 dic)",
+      "url": "https://www.politico.com/news/2026/12/21/democrats-2028-staff-hiring-strategy-01221743"
+     },
+     {
+      "label": "Axios – Beshear assume per il 2028 (13 dic)",
+      "url": "https://axios.com/2026/12/13/beshear-hiring-staff-2028-campaign"
+     }
+    ]
+   },
+   {
+    "title": "Huckabee Sanders e i donatori dei governatori",
+    "cosa": "L'elezione a vicepresidente della Republican Governors Association le apre l'accesso ad alcuni dei maggiori donatori del partito, secondo Axios.",
+    "perche": "È la base finanziaria che potrebbe sostenere una candidatura dopo aprile.",
+    "fonti": [
+     {
+      "label": "Axios – Sanders stirs 2028 buzz (20 dic)",
+      "url": "https://www.axios.com/2026/12/20/sarah-huckabee-sanders-2028-buzz"
+     }
+    ]
+   }
+  ]
+ },
+ "sondaggi": {
+  "items": [
+   {
+    "title": "AmericaFest: Vance 44%, Rubio 30%",
+    "cosa": "Sondaggio informale tra i partecipanti di Turning Point (Big Data Poll per Turning Point Action, 19 dicembre): Vance 44%, Rubio 30%, DeSantis 9%, McEntee 7%. Un anno fa Vance era all'84%.",
+    "perche": "Non è un campione rappresentativo, ma misura il calo di Vance nel cuore del movimento giovanile MAGA.",
+    "fonti": [
+     {
+      "label": "New York Post – Il sondaggio di AmericaFest (21 dic)",
+      "url": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/"
+     },
+     {
+      "label": "IBTimes UK – Vance dal 84% al 44% (21 dic)",
+      "url": "https://www.ibtimes.co.uk/jd-vance-leads-2028-republican-straw-poll-1840072"
+     }
+    ]
+   },
+   {
+    "title": "Politico/PF Global: valori o vittoria",
+    "cosa": "Tra gli elettori di Harris nel 2024 il 38% vuole che si ricandidi; tra i dem che privilegiano la vittoria Newsom (33%) supera Harris (31%). Tra gli elettori MAGA orientati alla vittoria Vance 47% e Trump Jr. 40%; tra quelli che privilegiano i valori Vance sale al 70%. Il 40% degli americani preferisce un candidato che non ha mai usato l'IA.",
+    "perche": "Il dilemma valori-vittoria divide entrambi i partiti; le cifre pubblicate sono parziali e per sottogruppi.",
+    "fonti": [
+     {
+      "label": "Yeni Şafak – Sondaggio Politico: candidati senza IA preferiti (25 dic)",
+      "url": "https://en.yenisafak.com/world/poll-americans-favor-presidential-candidates-who-skip-ai-3727143"
+     }
+    ]
+   },
+   {
+    "title": "Approvazione di Trump ai minimi",
+    "cosa": "Civiqs (tracker tra elettori registrati, al 24 dicembre): approva 33%, disapprova 60%. Economist/YouGov: saldo netto a -29 tra tutti gli adulti al 21 dicembre, e +50 tra i suoi elettori del 2024 (da +59 del 7 dicembre).",
+    "perche": "Il calo anche tra i suoi elettori pesa su chi si presenta come erede.",
+    "fonti": [
+     {
+      "label": "Newsweek – La mappa dell'approvazione di Trump a Natale (25 dic)",
+      "url": "https://newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716"
+     },
+     {
+      "label": "Civiqs – Tracker dell'approvazione di Trump",
+      "url": "https://civiqs.com/results/approve_president_trump_2025?uncertainty=true&zoomIn=true&annotations=true&net=true"
+     },
+     {
+      "label": "Newsweek – L'approvazione di Trump cala tra i suoi elettori (25 dic)",
+      "url": "https://newsweek.com/donald-trumps-approval-rating-takes-a-turn-among-his-own-voters-12868267"
+     }
+    ]
+   }
+  ]
+ },
+ "prossima": [
+  {
+   "when": "3 gennaio",
+   "text": "Si insedia il 120° Congresso con la nuova maggioranza democratica: partono le indagini che i possibili candidati useranno come vetrina.",
+   "fonti": []
+  },
+  {
+   "when": "inizio gennaio",
+   "text": "Trump decide su un'eventuale azione militare a Cuba («nelle prossime settimane»): passaggio chiave per Rubio e Vance.",
+   "fonti": []
+  },
+  {
+   "when": "4 gennaio",
+   "text": "Newsom lascia la guida della California; a inizio gennaio anche DeSantis lascia la Florida.",
+   "fonti": [
+    {
+     "label": "Washington Times – Newsom: la California come palestra (23 dic)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/23/gov-gavin-newsom-says-presidential-bona-fides-running-california/"
+    },
+    {
+     "label": "Washington Times – DeSantis smentisce il ritiro (24 dic)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/24/ron-desantis-calls-bull-claim-hes-given-2028-white-house-bid/"
+    }
+   ]
+  },
+  {
+   "when": "12 e 14 gennaio",
+   "text": "Comizi di Ro Khanna a Bucks County e nella Bay Area, attesi come lancio della candidatura.",
+   "fonti": [
+    {
+     "label": "Philadelphia Inquirer – Il comizio di Khanna a Bucks County (14 dic)",
+     "url": "https://www.inquirer.com/politics/pennsylvania/ro-khanna-presidential-campaign-bucks-rally-20261214.html"
+    }
+   ]
+  },
+  {
+   "when": "fine gennaio",
+   "text": "Parte il tour del libro «Next» di Pete Buttigieg.",
+   "fonti": [
+    {
+     "label": "Politico Playbook PM – La visita riservata di Buttigieg in South Carolina (22 dic)",
+     "url": "https://www.politico.com/newsletters/playbook-pm/2026/12/22/buttigiegs-quiet-south-carolina-visit-01224481"
+    }
+   ]
+  }
+ ]
+}

@@ -1042,5 +1042,85 @@
     "url": "https://www.ibtimes.co.uk/marquette-poll-finds-only-12-strongly-approve-trump-down-29-early-2025-1839518"
    }
   ]
+ },
+ {
+  "id": "2026-12-19-tpusa-r",
+  "race": "R",
+  "scope": "Nazionale",
+  "pollster": "Big Data Poll per Turning Point Action",
+  "fieldStart": "2026-12-19",
+  "fieldEnd": "2026-12-19",
+  "universe": "Partecipanti ad AmericaFest (sondaggio informale, non probabilistico)",
+  "sample": "",
+  "moe": "",
+  "addedIn": "2026-12-27",
+  "results": [
+   {
+    "slug": "jd-vance",
+    "name": "JD Vance",
+    "pct": 44
+   },
+   {
+    "slug": "marco-rubio",
+    "name": "Marco Rubio",
+    "pct": 30
+   },
+   {
+    "slug": "ron-desantis",
+    "name": "Ron DeSantis",
+    "pct": 9
+   },
+   {
+    "slug": "john-mcentee",
+    "name": "John McEntee",
+    "pct": 7
+   }
+  ],
+  "note": "Straw poll tra i partecipanti alla convention di Turning Point USA a Phoenix, non rappresentativo degli elettori repubblicani; un anno prima Vance era all'84% e Rubio al 5%. Campione e margine non pubblicati.",
+  "fonti": [
+   {
+    "label": "New York Post – Il sondaggio di AmericaFest (21 dic)",
+    "url": "https://nypost.com/2026/12/21/us-news/jd-vance-support-plummets-40-points-in-turning-point-usa-americafest-2028-straw-poll/"
+   },
+   {
+    "label": "IBTimes UK – Vance dal 84% al 44% (21 dic)",
+    "url": "https://www.ibtimes.co.uk/jd-vance-leads-2028-republican-straw-poll-1840072"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-civiqs-app",
+  "race": "approval",
+  "scope": "Nazionale",
+  "pollster": "Civiqs",
+  "fieldStart": "2026-12-24",
+  "fieldEnd": "2026-12-24",
+  "universe": "Elettori registrati",
+  "sample": "151.165 risposte cumulative dal 20 gennaio 2025",
+  "moe": "",
+  "addedIn": "2026-12-27",
+  "results": [
+   {
+    "slug": "approva",
+    "name": "Approva",
+    "pct": 33
+   },
+   {
+    "slug": "disapprova",
+    "name": "Disapprova",
+    "pct": 60
+   }
+  ],
+  "note": "Tracker continuo, dato al 24 dicembre; margine d'errore non indicato.",
+  "fonti": [
+   {
+    "label": "Civiqs – Tracker dell'approvazione di Trump",
+    "url": "https://civiqs.com/results/approve_president_trump_2025?uncertainty=true&zoomIn=true&annotations=true&net=true"
+   },
+   {
+    "label": "Newsweek – La mappa dell'approvazione di Trump a Natale (25 dic)",
+    "url": "https://newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716"
+   }
+  ]
  }
 ]
